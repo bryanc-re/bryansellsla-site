@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bryan Castro real estate</title>
-<meta name="claude:search" content="A bright, bilingual English and Spanish real estate education site where each short social video gets its own guide page. Visitors search or browse a video library by goal, open a video's breakdown with charts, worked examples and common mistakes, and fill in a question form to text or email the agent. Bold yellow, mint, coral and sky blue blocks with thick navy outlines and offset shadows, like a playful creator homepage.">
+<meta name="claude:search" content="A bright, bilingual English and Spanish real estate education site where each short social video gets its own guide page. Visitors search or browse a video library by goal, open a video's breakdown with charts, worked examples and common mistakes, and subscribe to a weekly or monthly rates email, and fill in a question form to text or email the agent. Bold yellow, mint, coral and sky blue blocks with thick navy outlines and offset shadows, like a playful creator homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--cream:#fffbea;--ink:#0f2147;--soft:#4b5675;--yel:#ffda4d;--mint:#7eeec0;--mintbg:#cdf5df;--sky:#8bdcff;--coral:#e8483f;--salmon:#ffb1a1;--lav:#f0e2f7;--line:#0f2147}
+:root{color-scheme:light;--cream:#f5f6f1;--ink:#2a2b2c;--soft:#55585c;--grn:#8cc63f;--grnd:#4a7a17;--coral:#8cc63f;--yel:#d8eeb5;--mint:#b9e07f;--mintbg:#e5f3d0;--sky:#cfe3f0;--salmon:#ffc9b8;--lav:#ecebe4;--line:#2a2b2c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px}
 body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
@@ -21,16 +21,18 @@ a{color:inherit}
 img{max-width:100%;display:block}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:2px solid var(--line)}
-.eyebrow{color:var(--coral);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.eyebrow{color:var(--grnd);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
 .lede{font-size:18px;color:var(--soft);max-width:60ch}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--line);background:var(--coral);color:#fff;font:700 16px Figtree,sans-serif;text-decoration:none;cursor:pointer;box-shadow:3px 3px 0 var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--line);background:var(--grn);color:var(--ink);font:700 16px Figtree,sans-serif;text-decoration:none;cursor:pointer;box-shadow:3px 3px 0 var(--line)}
 .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--line)}
-.btn.navy{background:var(--ink)}
+.btn.navy{background:var(--ink);color:#fff}
 .btn.white{background:#fff;color:var(--ink)}
 .btn.yel{background:var(--yel);color:var(--ink)}
 .btn.sm{min-height:44px;padding:0 16px;font-size:15px}
 @media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+.topbar{background:var(--ink);color:#fff;text-align:center;font-size:14px;font-weight:600;line-height:20px}
+.topbar a{display:inline-block;padding:8px 16px;text-underline-offset:3px}
 nav{position:sticky;top:0;z-index:9;background:var(--cream);border-bottom:2px solid var(--line);padding:10px max(5vw,16px)}
 nav .wrap{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
@@ -59,7 +61,7 @@ nav .wrap{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
 .frame{position:relative;max-width:420px;justify-self:center;width:100%}
 .frame .pic{border:3px solid var(--line);border-radius:28px;background:var(--mint);padding:14px;transform:rotate(1.5deg);box-shadow:8px 8px 0 var(--line)}
 .frame .pic img{border-radius:18px;border:2px solid var(--line);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top}
-.sticker{position:absolute;top:-6px;right:-10px;width:104px;height:104px;border-radius:50%;background:var(--coral);color:#fff;border:3px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;font:800 14px/1.1 "Bricolage Grotesque",sans-serif;transform:rotate(-8deg);padding:10px}
+.sticker{position:absolute;top:-6px;right:-10px;width:104px;height:104px;border-radius:50%;background:var(--grn);color:var(--ink);border:3px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;font:800 14px/1.1 "Bricolage Grotesque",sans-serif;transform:rotate(-8deg);padding:10px}
 .hey{position:absolute;left:-14px;bottom:-22px;background:#fff;border:3px solid var(--line);border-radius:16px;padding:10px 18px;box-shadow:4px 4px 0 var(--line);transform:rotate(-2deg)}
 .hey b{font:800 19px "Bricolage Grotesque",sans-serif;display:block}
 .hey span{font-size:14px;font-weight:600}
@@ -76,7 +78,7 @@ nav .wrap{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){.card:hover .thumb{transform:none}}
 .tagrow{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .tag{display:inline-block;border:2px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;background:var(--yel)}
-.tag.invest{background:var(--mint)}.tag.fin{background:var(--salmon)}.tag.mkt{background:var(--sky)}
+.tag.invest{background:var(--mint)}.tag.fin{background:var(--salmon)}.tag.mkt{background:var(--sky)}.tag.life{background:var(--lav)}
 .plat{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
 .card h3{font-size:19px}
 .card p{font-size:15px;color:var(--soft)}
@@ -100,6 +102,27 @@ nav .wrap{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
 .who img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
 .who small{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;line-height:1.4}
 .contact .lede{margin:14px 0 20px}
+.rates{background:#fff}
+@media(max-width:820px){.rates{scroll-margin-top:48px}}
+.rates .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 40px;align-items:start}
+@media(max-width:860px){.rates .wrap{grid-template-columns:minmax(0,1fr)}}
+.rates .lede{margin-top:14px}
+.issue{margin-top:22px;max-width:400px;background:#fff;border:1px solid #cfd5e2;border-radius:6px;padding:16px 18px 14px}
+.issue>div>table:nth-of-type(3){margin-bottom:12px!important}
+.issue p{font-size:12px;line-height:17px;color:var(--soft)}
+html[lang=en] .issue .es,html[lang=es] .issue .en{display:none}
+#rform>.btn{width:100%}
+.pick{border:0;padding:0;margin:0 0 14px}
+.pick legend{font-weight:700;font-size:15px;padding:0;margin-bottom:5px}
+.pick div{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--line);border-radius:12px;overflow:hidden}
+.pick input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}
+.pick label{display:flex;align-items:center;justify-content:center;min-height:46px;cursor:pointer}
+.pick label+input+label{border-left:2px solid var(--line)}
+.pick input:checked+label{background:var(--yel)}
+.pick input:focus-visible+label{outline:3px solid var(--coral);outline-offset:-5px}
+#rmsg{font-weight:700;margin-top:10px}
+#rout{margin-top:10px}
+#rout[hidden]{display:none}
 .fine{font-size:13px;color:var(--soft);margin-top:14px}
 #form{background:#fff;border:2px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,30px);box-shadow:6px 6px 0 var(--line)}
 .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
@@ -118,7 +141,10 @@ textarea{min-height:100px;resize:vertical}
 .acts{display:flex;gap:10px;flex-wrap:wrap}
 .acts .btn{flex:1 1 150px}
 #copied{font-weight:700;color:var(--coral);margin-top:8px;min-height:1.5em}
-footer{background:var(--yel)}
+footer{background:var(--ink);color:#fff}footer .base{border-top-color:rgba(255,255,255,.25)}footer .btn.white{color:var(--ink)}
+.links a[aria-current=page],#copied,.toast{color:var(--grnd)!important}
+.avemark{margin-top:18px;display:inline-block}.avemark b{font:900 34px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.05em;color:#fff}.avemark b i{display:inline-block;width:.26em;height:.26em;border-radius:50%;background:var(--grn);margin-left:.04em}.avemark span{display:block;font-size:11px;letter-spacing:.32em;font-weight:700;margin-top:4px}.avemark span em{font-style:normal;color:var(--grn)}
+.brand small i,.who small i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--grn);margin-left:1px}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:28px}
 @media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
 footer h4{margin:0 0 10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
@@ -174,12 +200,14 @@ footer .brandf b{font:800 26px "Bricolage Grotesque",sans-serif;display:block}
 </style>
 </head>
 <body>
+<div class="topbar"><a href="#rates" data-t="rTop">Get my free rates newsletter</a></div>
 <nav>
  <div class="wrap">
-  <a class="brand" href="#home"><img src="img/avatar.jpg" alt=""><span><b>Bryan Castro</b><small>The Ave Agency</small></span></a>
+  <a class="brand" href="#home"><img src="img/avatar.jpg" alt=""><span><b>Bryan Castro</b><small>The Ave<i></i> Agency</small></span></a>
   <div class="links">
    <a href="#home" id="nHome" data-t="home">Home</a>
    <a href="#library" id="nLib" data-t="lib">Video Library</a>
+   <a href="#rates" data-t="rates">Rates</a>
    <a href="#contact" data-t="contact">Contact</a>
   </div>
   <div class="lang" role="group" aria-label="Language">
@@ -190,6 +218,37 @@ footer .brandf b{font:800 26px "Bricolage Grotesque",sans-serif;display:block}
  </div>
 </nav>
 <main id="view"></main>
+<section class="band rates" id="rates">
+ <div class="wrap">
+  <div>
+   <h2 data-t="rH">Want to know the rates? Get my free newsletter.</h2>
+   <p class="lede" data-t="rLede">Subscribe here and I'll email you where conventional, FHA and VA rates are at, every week or once a month.</p>
+   <div class="issue">
+    <div class="en" lang="en"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 22px;"><tr><td align="left" valign="bottom" style="padding:0 0 10px;border-bottom:2px solid #1557d6;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;font-size:19px;line-height:24px;font-weight:bold;"><span style="color:#1557d6;">Bryan Castro</span><br><span style="font-size:13px;line-height:20px;font-weight:normal;color:#5f6b80;">The Ave Agency</span></td><td align="right" valign="bottom" style="padding:0 0 10px;border-bottom:2px solid #1557d6;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#5f6b80;"><b style="font-size:15px;line-height:24px;color:#1a1a1a;">Rates Newsletter</b><br>12/23/2026</td></tr></table><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 8px;"><tr><td align="left" valign="bottom" style="font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;font-size:16px;line-height:22px;"><b>Conventional</b><br><span style="font-size:30px;line-height:36px;font-weight:bold;">7.20%</span></td><td align="right" valign="bottom" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;font-weight:bold;color:#1557d6;">&#9650; 0.06 this week<br>&#9650; 1.02 past year</td></tr></table><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 30px;"><tr><td style="padding:0;"><img src="img/rates-conv.png" width="500" height="140" alt="Conventional: from 6.18% to 7.20% over the past year" style="display:block;width:100%;height:140px;border:0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;"></td><td width="44" style="padding:0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="28" valign="top" align="right" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">7.50%</td></tr><tr><td height="84" valign="middle" align="right" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">6.50%</td></tr><tr><td height="28" valign="bottom" align="right" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">5.50%</td></tr></table></td></tr><tr><td style="padding:5px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td width="12.5%" align="left" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">Dec</td><td width="25%" align="center" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">Mar</td><td width="25%" align="center" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">Jun</td><td width="25%" align="center" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">Sep</td><td width="12.5%" align="right" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">Dec</td></tr></table></td><td></td></tr></table><p style="margin-bottom:8px;color:var(--ink);font-weight:600">I'm a real estate agent, not a lender. These are national averages, not rates I'm offering.</p><p>You also get FHA and VA. National average from Optimal Blue, through FRED. Not a loan offer.</p></div>
+    <div class="es" lang="es"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 22px;"><tr><td align="left" valign="bottom" style="padding:0 0 10px;border-bottom:2px solid #1557d6;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;font-size:19px;line-height:24px;font-weight:bold;"><span style="color:#1557d6;">Bryan Castro</span><br><span style="font-size:13px;line-height:20px;font-weight:normal;color:#5f6b80;">The Ave Agency</span></td><td align="right" valign="bottom" style="padding:0 0 10px;border-bottom:2px solid #1557d6;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#5f6b80;"><b style="font-size:15px;line-height:24px;color:#1a1a1a;">Newsletter de tasas</b><br>12/23/2026</td></tr></table><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 8px;"><tr><td align="left" valign="bottom" style="font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;font-size:16px;line-height:22px;"><b>Convencional</b><br><span style="font-size:30px;line-height:36px;font-weight:bold;">7.20%</span></td><td align="right" valign="bottom" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;font-weight:bold;color:#1557d6;">&#9650; 0.06 esta semana<br>&#9650; 1.02 en un año</td></tr></table><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 30px;"><tr><td style="padding:0;"><img src="img/rates-conv.png" width="500" height="140" alt="Convencional: de 6.18% a 7.20% en un año" style="display:block;width:100%;height:140px;border:0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;"></td><td width="44" style="padding:0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="28" valign="top" align="right" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">7.50%</td></tr><tr><td height="84" valign="middle" align="right" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">6.50%</td></tr><tr><td height="28" valign="bottom" align="right" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">5.50%</td></tr></table></td></tr><tr><td style="padding:5px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td width="12.5%" align="left" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">dic</td><td width="25%" align="center" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">mar</td><td width="25%" align="center" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">jun</td><td width="25%" align="center" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">sep</td><td width="12.5%" align="right" style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:14px;color:#5f6b80;">dic</td></tr></table></td><td></td></tr></table><p style="margin-bottom:8px;color:var(--ink);font-weight:600">Soy agente de bienes raíces, no prestamista. Estos son promedios nacionales, no tasas que yo ofrezco.</p><p>También recibes FHA y VA. Promedio nacional de Optimal Blue, por medio de FRED. No es una oferta de préstamo.</p></div>
+   </div>
+  </div>
+  <form id="rform" novalidate>
+   <div class="f"><label for="rn" data-t="fName">Full name</label><input id="rn" autocomplete="name"></div>
+   <div class="g2">
+    <div class="f"><label for="rp" data-t="fPhone">Phone</label><input id="rp" type="tel" autocomplete="tel" inputmode="tel"></div>
+    <div class="f"><label for="re" data-t="rEmail">Email</label><input id="re" type="email" autocomplete="email"></div>
+   </div>
+   <div class="f"><label for="ro" data-t="rOften">How often?</label><select id="ro"><option value="weekly" data-t="rWeek">Every week</option><option value="monthly" data-t="rMonth">Once a month</option></select></div>
+   <fieldset class="f pick"><legend data-t="rLang">Which language do you want it in?</legend>
+    <div><input type="radio" name="rl" id="rlen" value="en" checked><label for="rlen">English</label><input type="radio" name="rl" id="rles" value="es"><label for="rles">Español</label></div>
+   </fieldset>
+   <div hidden><label for="rw">Website</label><input id="rw" tabindex="-1" autocomplete="off"></div>
+   <button class="btn navy" type="submit" id="rgo" data-t="rGo">Subscribe</button>
+   <p id="rmsg" role="status"></p>
+   <div class="acts" id="rout" hidden>
+    <a class="btn" id="rsms" href="sms:+13239013707" data-t="byText">Send by text</a>
+    <a class="btn white" id="rmail" href="mailto:Bryan@theave.agency" data-t="byEmail">Send by email</a>
+   </div>
+   <p class="fine" data-t="rFine">Bryan may also call or text you about real estate. You can stop the newsletter any time.</p>
+  </form>
+ </div>
+</section>
 <section class="band contact" id="contact">
  <div class="wrap">
   <div>
@@ -231,7 +290,7 @@ footer .brandf b{font:800 26px "Bricolage Grotesque",sans-serif;display:block}
 <div id="after"></div>
 <footer class="band">
  <div class="wrap">
-  <div class="brandf"><b>Bryan Castro</b><p style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700">The Ave Agency · DRE #02449315</p><p style="margin-top:10px" data-t="fAbout">Helping buyers, homeowners and investors make confident real estate decisions through clear education. Hablo español.</p><p style="margin-top:10px">(323) 901-3707 · Bryan@theave.agency</p></div>
+  <div class="brandf"><b>Bryan Castro</b><p style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700">The Ave Agency · DRE #02449315</p><p style="margin-top:10px" data-t="fAbout">Helping buyers, homeowners and investors make confident real estate decisions through clear education. Hablo español.</p><p style="margin-top:10px">(323) 901-3707 · Bryan@theave.agency</p><div class="avemark" aria-label="The Ave Real Estate Agency"><b>theAve<i></i></b><span><em>REAL ESTATE</em> AGENCY</span></div></div>
   <div><h4 data-t="topics">Topics</h4><ul id="fTopics"></ul></div>
   <div><h4 data-t="follow">Follow and connect</h4><ul id="fSocial"></ul></div>
  </div>
@@ -242,15 +301,18 @@ footer .brandf b{font:800 26px "Bricolage Grotesque",sans-serif;display:block}
 {
 /* ---- Fill these in. Leave "" to hide. ---- */
 const SOCIAL = {tiktok: "bryansellsla", instagram: "bryansellsla", facebook: ""};          /* handles or full https links */
+const COLLECTOR = "";   /* the Google Sheet web app address, ending in /exec. Empty: people send their signup by text or email. */
 const S = s => s; /* plain string marker */
 
 const CATS = {
  buy: {cls: "", ico: "key", en: "Buying a Home", es: "Comprar casa", d: {en: "Step-by-step guidance from pre-approval to closing day.", es: "Guía paso a paso, desde la pre-aprobación hasta el cierre."}, pills: {en: ["First-time homebuyers", "Down payments", "Closing costs", "Inspections"], es: ["Primera casa", "Enganche", "Costos de cierre", "Inspecciones"]}},
  invest: {cls: "invest", ico: "up", en: "Real Estate Investing", es: "Inversión en bienes raíces", d: {en: "Numbers-first breakdowns of rental income, ADUs and deals.", es: "Los números de rentas, ADUs y negocios, explicados."}, pills: {en: ["Gross rent multiplier (GRM)", "Rent rolls", "ADUs", "Cash flow"], es: ["Multiplicador de renta (GRM)", "Rent roll", "ADUs", "Flujo de efectivo"]}},
  fin: {cls: "fin", ico: "dollar", en: "Homeownership & Financing", es: "Ser dueño y financiamiento", d: {en: "Loans, equity tools and smart ways to protect your payment.", es: "Préstamos, tu plusvalía y cómo cuidar tu pago."}, pills: {en: ["Refinancing", "HELOCs", "FHA loans", "Conventional loans"], es: ["Refinanciar", "HELOC", "Préstamos FHA", "Préstamos convencionales"]}},
- mkt: {cls: "mkt", ico: "chart", en: "Real Estate Market Updates", es: "Noticias del mercado", d: {en: "Local prices, interest rates and housing trends.", es: "Precios locales, tasas de interés y tendencias."}, pills: {en: ["Local prices", "Interest rates", "Market trends"], es: ["Precios locales", "Tasas de interés", "Tendencias"]}}
+ mkt: {cls: "mkt", ico: "chart", en: "Real Estate Market Updates", es: "Noticias del mercado", d: {en: "Local prices, interest rates and housing trends.", es: "Precios locales, tasas de interés y tendencias."}, pills: {en: ["Local prices", "Interest rates", "Market trends"], es: ["Precios locales", "Tasas de interés", "Tendencias"]}},
+ life: {cls: "life", ico: "smile", en: "Behind the Scenes", es: "Detrás de cámaras", d: {en: "The fun side of real estate.", es: "El lado divertido de bienes raíces."}, pills: {en: [], es: []}}
 };
 const ICONS = {
+ smile: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 14c1 1.600 2.400 2.400 4 2.400s3-.8 4-2.400M9 9.500v.01M15 9.500v.01"/></svg>',
  key: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg>',
  up: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>',
  dollar: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c0-1.4-1.3-2.2-3-2.2s-3 .8-3 2.2c0 3 6 1.6 6 4.6 0 1.4-1.3 2.4-3 2.4s-3-1-3-2.4M12 6v12"/></svg>',
@@ -274,9 +336,27 @@ const NEWBUILD = {
          [{en: "Skipping the inspection because it's new", es: "No inspeccionar porque es nueva"}, {en: "New homes can still have mistakes. A private inspection before closing is worth it.", es: "Las casas nuevas también pueden tener errores. Vale la pena una inspección privada antes de cerrar."}],
          [{en: "Not asking about HOA dues", es: "No preguntar por la cuota de HOA"}, {en: "Gated communities with a clubhouse have monthly HOA dues. Add them to your payment before you decide.", es: "Las comunidades privadas con casa club tienen cuota mensual de HOA. Súmala a tu pago antes de decidir."}]]
 };
-/* One entry per video. id = the link: yoursite#id. url = the original post (optional). */
+/* One entry per video, newest first. id = the link: yoursite#id. url = the original post (optional).
+   grp = same property or same topic: the home page never shows two from one grp. */
 const GUIDES = [
- {id: "toll-brothers-3-bed-montebello", img: "img/toll3.jpg", cat: "buy", plat: "TikTok", url: "",
+ {id: "metro-heights-townhomes", grp: "metro", img: "img/metro-townhomes.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7724095613939338510",
+  kw: "metro heights townhome townhomes montebello toll brothers new construction community walkthrough casa nueva",
+  title: {en: "Walk through the new townhomes at Metro Heights", es: "Recorrido por los townhomes nuevos de Metro Heights"},
+  sum: {en: "A walkthrough of the new Toll Brothers townhome community in Montebello, and what to look at when you visit.", es: "Un recorrido por la comunidad nueva de townhomes de Toll Brothers en Montebello, y en qué fijarte cuando la visites."},
+  brk: {en: ["Metro Heights is a new gated community in the Montebello hills, close to Downtown LA. It has a clubhouse with pools and a gym, plus a 5-acre public park.", "A townhome usually gives you more floors and less yard to take care of. When you visit, count the stairs, check where guests park and ask what the HOA covers. Message me for prices and what's available today."],
+        es: ["Metro Heights es una comunidad privada nueva en las lomas de Montebello, cerca del centro de LA. Tiene casa club con albercas y gimnasio, y un parque público de 5 acres.", "Un townhome normalmente te da más pisos y menos patio que cuidar. Cuando lo visites, fíjate en las escaleras, dónde se estacionan las visitas y qué cubre el HOA. Escríbeme para los precios y lo que hay disponible hoy."]},
+  src: {en: "Source: Toll Brothers, Metro Heights page, Dec 22, 2026. Details can change.", es: "Fuente: Toll Brothers, página de Metro Heights, 22 dic. 2026. Los detalles pueden cambiar."},
+  more: "https://www.tollbrothers.com/luxury-homes-for-sale/California/Metro-Heights",
+  warn: NEWBUILD.warn},
+ {id: "maywood-55th-walkthrough", grp: "maywood", img: "img/maywood-walk.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7722631757505252638",
+  kw: "maywood 55th st walkthrough new listing 2 bed corner lot garage adu casa recorrido",
+  title: {en: "Come tour this Maywood home with me", es: "Recorre conmigo esta casa en Maywood"},
+  sum: {en: "I walk you through a 2 bed, 1 bath home at 3700 E 55th St with a brand new roof, new HVAC and a corner lot.", es: "Te enseño una casa de 2 recámaras y 1 baño en 3700 E 55th St, con techo nuevo, HVAC nuevo y lote de esquina."},
+  brk: {en: ["The home has 2 bedrooms and 1 bathroom. It's fully rehabbed, with a brand new roof, brand new HVAC and a one car garage on a corner lot. It was listed at $729,000 when I posted this video.", "On a home like this, the roof and HVAC are two of the most expensive things to replace, so new ones can save you money early on. Message me to check if it's still available."],
+        es: ["La casa tiene 2 recámaras y 1 baño. Está completamente remodelada, con techo nuevo, HVAC nuevo y garaje para un carro en un lote de esquina. Estaba en $729,000 cuando publiqué este video.", "En una casa así, el techo y el HVAC son de lo más caro de reemplazar, así que tenerlos nuevos te puede ahorrar dinero al principio. Escríbeme para ver si sigue disponible."]},
+  warn: [[{en: "Not asking for the rehab permits", es: "No pedir los permisos de la remodelación"}, {en: "On any remodeled home, ask what work was done and which permits were pulled.", es: "En cualquier casa remodelada, pregunta qué trabajo se hizo y qué permisos se sacaron."}],
+         [{en: "Assuming you can build an ADU", es: "Dar por hecho que puedes construir un ADU"}, {en: "Check with the city first. Lot size, parking and utilities all matter.", es: "Pregunta primero a la ciudad. Importan el tamaño del lote, el estacionamiento y los servicios."}]]},
+ {id: "toll-brothers-3-bed-montebello", grp: "metro", img: "img/toll3.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7722258664375029022",
   kw: "toll brothers montebello metro heights new construction brand new 3 bed casa nueva",
   title: {en: "Brand-new 3-bed Toll Brothers home in Montebello", es: "Casa nueva de 3 recámaras de Toll Brothers en Montebello"},
   sum: {en: "Metro Heights by Toll Brothers: brand-new, gated homes in the Montebello hills, with 3-bedrooms from $815,000.", es: "Metro Heights de Toll Brothers: casas nuevas en una comunidad privada en las lomas de Montebello, con 3 recámaras desde $815,000."},
@@ -287,7 +367,7 @@ const GUIDES = [
   src: {en: "Source: Toll Brothers, Metro Heights page, Dec 22, 2026. Prices and the rate offer change and have terms, so ask me for today's numbers.", es: "Fuente: Toll Brothers, página de Metro Heights, 22 dic. 2026. Los precios y la tasa cambian y tienen condiciones; pregúntame los números de hoy."},
   more: "https://www.tollbrothers.com/luxury-homes-for-sale/California/Metro-Heights",
   warn: NEWBUILD.warn},
- {id: "toll-brothers-5-bed-montebello", img: "img/toll5.jpg", cat: "buy", plat: "TikTok", url: "",
+ {id: "toll-brothers-5-bed-montebello", grp: "metro", img: "img/toll5.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7721873661006859533",
   kw: "toll brothers montebello metro heights new construction brand new 5 bed family casa nueva",
   title: {en: "Brand-new 5-bed Toll Brothers home in Montebello", es: "Casa nueva de 5 recámaras de Toll Brothers en Montebello"},
   sum: {en: "Metro Heights by Toll Brothers: 5-bedroom homes of about 3,000 sq ft in the Montebello hills, from $1,488,000.", es: "Metro Heights de Toll Brothers: casas de 5 recámaras de unos 3,000 pies cuadrados en las lomas de Montebello, desde $1,488,000."},
@@ -298,15 +378,11 @@ const GUIDES = [
   src: {en: "Source: Toll Brothers, Metro Heights page, Dec 22, 2026. Prices and the rate offer change and have terms, so ask me for today's numbers.", es: "Fuente: Toll Brothers, página de Metro Heights, 22 dic. 2026. Los precios y la tasa cambian y tienen condiciones; pregúntame los números de hoy."},
   more: "https://www.tollbrothers.com/luxury-homes-for-sale/California/Metro-Heights",
   warn: NEWBUILD.warn},
- {id: "cant-afford-down-payment", img: "img/cantafford.jpg", cat: "buy", plat: "TikTok", url: "",
+ {id: "cant-afford-down-payment", grp: "enganche", img: "img/cantafford.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7721474140451949838",
   kw: "down payment enganche fha conventional 3% closing costs first-time afford",
   title: {en: "Can't afford the down payment?", es: "¿No te alcanza para el enganche?"},
   sum: {en: "You may need a lot less than 20%. Low down payment loans and closing costs, explained simply.", es: "Puede que necesites mucho menos del 20%. Préstamos con poco enganche y costos de cierre, explicados fácil."}, ...DP},
- {id: "no-tienes-para-el-enganche", img: "img/enganche.jpg", cat: "buy", plat: "TikTok", url: "",
-  kw: "enganche down payment fha 3% espanol primera casa",
-  title: {en: "No money for the down payment? (Spanish video)", es: "¿No tienes para el enganche?"},
-  sum: {en: "My Spanish video on buying with a small down payment: FHA, 3% down and help programs.", es: "Cómo comprar con poco enganche: FHA, 3% de enganche y programas de ayuda."}, ...DP},
- {id: "108th-st-2-homes-1-lot", img: "img/108th.jpg", cat: "invest", plat: "TikTok", url: "",
+ {id: "108th-st-2-homes-1-lot", img: "img/108th.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7721156679248743693",
   kw: "108th st home tour 2 homes 1 lot two houses rental income casas terreno",
   title: {en: "108th St home tour: 2 homes, 1 lot", es: "Recorrido en la calle 108: 2 casas, 1 terreno"},
   sum: {en: "Two homes on one lot: live in one and rent the other to help pay the mortgage.", es: "Dos casas en un terreno: vive en una y renta la otra para ayudarte con la hipoteca."},
@@ -314,7 +390,7 @@ const GUIDES = [
         es: ["Dos casas en un terreno es de las mejores opciones para tu primera propiedad: vives en una y rentas la otra.", "Algunos prestamistas pueden contar parte de la renta para ayudarte a calificar. Revisa que las dos unidades tengan permisos. Escríbeme para los detalles de esta propiedad."]},
   warn: [[{en: "Not checking permits", es: "No revisar permisos"}, {en: "Ask for permits for both homes. Unpermitted units are harder to rent legally, insure and finance.", es: "Pide los permisos de las dos casas. Una unidad sin permisos es más difícil de rentar legalmente, asegurar y financiar."}],
          [{en: "Counting on rent you haven't confirmed", es: "Contar con una renta que no confirmaste"}, {en: "Look up real rents nearby before you count on the income.", es: "Busca rentas reales en la zona antes de contar con ese ingreso."}]]},
- {id: "maywood-home-tour", img: "img/maywood.jpg", cat: "buy", plat: "TikTok", url: "",
+ {id: "maywood-home-tour", grp: "maywood", img: "img/maywood.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7720704089939660046",
   kw: "maywood home tour casa recorrido",
   title: {en: "Home tour in Maywood, CA", es: "Recorrido de casa en Maywood, CA"},
   sum: {en: "A walk through a home in Maywood. Ask me for the details and what similar homes nearby sold for.", es: "Un recorrido por una casa en Maywood. Pregúntame por los detalles y en cuánto se vendieron casas parecidas."},
@@ -322,15 +398,19 @@ const GUIDES = [
         es: ["Maywood es una ciudad pequeña y unida junto a Huntington Park, Bell y Vernon, cerca del centro de LA.", "Cuando veas una casa, mira más allá de la decoración: revisa el techo, las ventanas, el panel eléctrico y señales de agua. Escríbeme para el precio y los detalles."]},
   warn: [[{en: "Falling for staging", es: "Enamorarte de la decoración"}, {en: "Furniture and paint can hide problems. The inspection tells you what you're really buying.", es: "Los muebles y la pintura pueden esconder problemas. La inspección te dice lo que de verdad compras."}],
          [{en: "Skipping comps", es: "No ver comparables"}, {en: "Know what similar homes nearby sold for before you make an offer.", es: "Conoce en cuánto se vendieron casas parecidas antes de ofertar."}]]},
- {id: "front-house-brand-new-adu", img: "img/fronthouse.jpg", cat: "invest", plat: "TikTok", url: "",
-  kw: "front house brand new adu backyard rental income casa adu",
-  title: {en: "Front house + brand-new ADU", es: "Casa al frente + ADU nuevo"},
+ {id: "front-house-brand-new-adu", grp: "45th", img: "img/fronthouse.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7718512944438381838",
+  kw: "1040 w 45th st 45th 6 bed 4 bath front house brand new adu backyard rental income casa adu",
+  title: {en: "Front house + brand-new ADU on 45th St", es: "Casa al frente + ADU nuevo en la 45th St"},
   sum: {en: "A front house with a brand-new ADU in the back: two incomes or room for family on one lot.", es: "Una casa al frente con un ADU nuevo atrás: dos ingresos o espacio para la familia en un terreno."},
   brk: {en: ["An ADU is a second, smaller home on the same lot. A new one means fewer repairs and modern finishes.", "You can rent it out to help pay the mortgage, or use it for parents or grown kids. Message me for this property's details."],
         es: ["Un ADU es una segunda casa más chica en el mismo terreno. Uno nuevo significa menos reparaciones y acabados modernos.", "Puedes rentarlo para ayudarte con la hipoteca, o usarlo para tus papás o tus hijos grandes. Escríbeme para los detalles de esta propiedad."]},
   warn: [[{en: "Not asking for the ADU's final sign-off", es: "No pedir la aprobación final del ADU"}, {en: "Make sure the city signed off on the ADU before you buy.", es: "Asegúrate de que la ciudad aprobó el ADU antes de comprar."}],
          [{en: "Forgetting separate utilities", es: "Olvidar los servicios separados"}, {en: "Ask whether the ADU has its own meters. It affects how you charge rent.", es: "Pregunta si el ADU tiene sus propios medidores. Cambia cómo cobras la renta."}]]},
- {id: "la-basements", img: "img/basements.jpg", cat: "mkt", plat: "TikTok", url: "",
+ {id: "no-tienes-para-el-enganche", grp: "enganche", img: "img/enganche.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7717801534842506509",
+  kw: "enganche down payment fha 3% espanol primera casa",
+  title: {en: "No money for the down payment? (Spanish video)", es: "¿No tienes para el enganche?"},
+  sum: {en: "My Spanish video on buying with a small down payment: FHA, 3% down and help programs.", es: "Cómo comprar con poco enganche: FHA, 3% de enganche y programas de ayuda."}, ...DP},
+ {id: "la-basements", img: "img/basements.jpg", cat: "mkt", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7716689783791144206",
   kw: "basement basements la los angeles sotano earthquake",
   title: {en: "LA basements going extinct??", es: "¿Los sótanos en LA se están acabando?"},
   sum: {en: "Why so few LA homes have basements, and what to know if you find one.", es: "Por qué tan pocas casas en LA tienen sótano, y qué saber si encuentras una."},
@@ -338,9 +418,9 @@ const GUIDES = [
         es: ["La mayoría de las casas en LA tienen cimientos poco profundos. Sin inviernos helados no hace falta excavar hondo, y hacer un sótano cuesta mucho más.", "Algunas casas viejas sí tienen. Si encuentras un sótano, revisa humedad, grietas y permisos antes de contarlo como espacio habitable."]},
   warn: [[{en: "Counting it as a bedroom", es: "Contarlo como recámara"}, {en: "A basement needs permits, exits and windows to count as legal living space.", es: "Un sótano necesita permisos, salidas y ventanas para contar como espacio habitable legal."}],
          [{en: "Ignoring signs of water", es: "Ignorar señales de agua"}, {en: "Stains, smells or white crust on walls can mean moisture problems.", es: "Manchas, olores o costra blanca en las paredes pueden indicar humedad."}]]},
- {id: "adu-grm", img: "img/adu2.jpg", cat: "invest", plat: "TikTok", url: "",
-  kw: "adu grm gross rent multiplier cash flow rental casas terreno 2 casas en 1 terreno",
-  title: {en: "2 homes on 1 lot: how ADUs boost cash flow", es: "2 casas en 1 terreno: cómo un ADU sube tus ingresos"},
+ {id: "adu-grm", grp: "45th", img: "img/adu2.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7716294788105997582",
+  kw: "1040 w 45th st 45th 6 bed 4 bath adu grm gross rent multiplier cash flow rental casas terreno 2 casas en 1 terreno",
+  title: {en: "45th St: 2 homes on 1 lot and how ADUs boost cash flow", es: "45th St: 2 casas en 1 terreno y cómo un ADU sube tus ingresos"},
   sum: {en: "How an ADU changes rental income, and how investors use the gross rent multiplier (GRM) to compare deals fast.", es: "Cómo un ADU cambia tus rentas, y cómo los inversionistas usan el GRM para comparar propiedades rápido."},
   brk: {en: ["An ADU is a second, smaller home on the same lot. In LA it can turn one rent into two.", "GRM = price ÷ gross yearly rent. Lower is better, but it skips expenses, so use it as a first filter only."],
         es: ["Un ADU es una segunda casa más chica en el mismo terreno. En LA puede convertir una renta en dos.", "GRM = precio ÷ renta bruta anual. Más bajo es mejor, pero no cuenta gastos: úsalo solo como primer filtro."]},
@@ -351,7 +431,7 @@ const GUIDES = [
    note: {en: "Without the ADU the GRM is about 21.4. With it, about 13.2.", es: "Sin el ADU el GRM es de unos 21.4. Con él, unos 13.2."}, sample: 1},
   warn: [[{en: "Treating GRM as profit", es: "Confundir el GRM con ganancia"}, {en: "GRM skips expenses. Check taxes, insurance, repairs and vacancy.", es: "El GRM no cuenta gastos. Revisa impuestos, seguro, reparaciones y meses vacíos."}],
          [{en: "Buying an unpermitted ADU", es: "Comprar un ADU sin permisos"}, {en: "Ask for permits and final sign-off.", es: "Pide los permisos y la aprobación final."}]]},
- {id: "termite-inspection", img: "img/norwalk.jpg", cat: "buy", plat: "TikTok", url: "",
+ {id: "termite-inspection", img: "img/norwalk.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7715555787204087054",
   kw: "termite inspection termitas norwalk section 1 section 2 buyer seller inspection day",
   title: {en: "Inspection day in Norwalk: who orders the termite inspection?", es: "Inspección en Norwalk: ¿quién pide la de termitas?"},
   sum: {en: "Who usually orders and pays for the termite inspection, and what the report means.", es: "Quién suele pedir y pagar la inspección de termitas, y qué significa el reporte."},
@@ -359,36 +439,28 @@ const GUIDES = [
         es: ["En California, quién pide y paga la inspección se negocia y queda en el contrato. Muchas veces el vendedor paga la inspección y las reparaciones urgentes.", "Sección 1 = termitas o daño ahora. Sección 2 = condiciones que pueden causar problemas después. Algunos préstamos piden la Sección 1 resuelta antes de cerrar."]},
   warn: [[{en: "Skipping the inspection", es: "Saltarte la inspección"}, {en: "Termite damage hides inside walls and floors. The report is cheap compared with the repairs.", es: "El daño se esconde en paredes y pisos. El reporte es barato comparado con las reparaciones."}],
          [{en: "Agreeing to repairs verbally", es: "Acordar reparaciones de palabra"}, {en: "Put who pays for what, and by when, in the contract.", es: "Pon en el contrato quién paga qué y para cuándo."}]]},
- {id: "south-gate-market", img: "img/southgate.jpg", cat: "mkt", plat: "TikTok", url: "",
-  kw: "south gate news market update precios prices downey",
-  title: {en: "South Gate News: home prices at $724K", es: "Noticias de South Gate: precios en $724K"},
-  sum: {en: "Prices are up, but fewer homes are selling. Here's what that means for buyers and sellers.", es: "Los precios suben, pero se venden menos casas. Esto significa para compradores y vendedores."},
-  brk: {en: ["South Gate's median sale price was about $724,474 (3 months ending Nov 2026), up 2.8%. About one in four fewer homes sold, and those that did went about 1% over asking.", "Buying? Get your numbers ready first. Selling? Price it right from day one."],
-        es: ["El precio medio en South Gate fue de unos $724,474 (3 meses hasta nov. 2026), 2.8% más. Se vendieron como una de cada cuatro casas menos, y las vendidas fueron como 1% arriba del precio pedido.", "¿Vas a comprar? Prepara tus números primero. ¿Vas a vender? Pon el precio correcto desde el primer día."]},
+ {id: "rent-roll", img: "img/rentroll.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7714870793406074125",
+  kw: "rent roll investor units leases rental income",
+  title: {en: "What is a rent roll and how do investors use it?", es: "¿Qué es un rent roll y cómo lo usan los inversionistas?"},
+  sum: {en: "How to read a rent roll and spot missing information before buying an investment property.", es: "Cómo leer un rent roll y encontrar lo que falta antes de comprar una propiedad de inversión."},
+  brk: {en: ["A rent roll lists every unit: tenant, rent, lease dates, deposit and whether it's occupied.", "Investors use it to see the real income. Always check it against the leases and bank deposits."],
+        es: ["Un rent roll es la lista de cada unidad: inquilino, renta, fechas del contrato, depósito y si está ocupada.", "Los inversionistas lo usan para ver el ingreso real. Siempre compáralo con los contratos y los depósitos."]},
+  ex: {t: {en: "A 4-unit rent roll", es: "Rent roll de 4 unidades"}, d: {en: "Monthly rent by unit.", es: "Renta mensual por unidad."},
+   rows: [[{en: "Unit A, lease to Aug 2027", es: "Unidad A, contrato hasta ago. 2027"}, "$2,100"], [{en: "Unit B, month to month", es: "Unidad B, mes a mes"}, "$1,650"], [{en: "Unit C, lease to Mar 2027", es: "Unidad C, contrato hasta mar. 2027"}, "$2,050"], [{en: "Unit D, vacant", es: "Unidad D, vacía"}, "$0"], [{en: "Total monthly rent", es: "Renta mensual total"}, "$5,800"]],
+   note: {en: "Unit B pays well under the others and Unit D is empty: questions to ask before you offer.", es: "La B paga mucho menos y la D está vacía: preguntas antes de ofertar."}, sample: 1},
+  warn: [[{en: "Trusting the rent roll alone", es: "Confiar solo en el rent roll"}, {en: "Ask for leases and proof of deposits.", es: "Pide los contratos y pruebas de depósitos."}],
+         [{en: "Missing local rent rules", es: "No conocer las reglas de renta"}, {en: "Some cities limit rent increases. Check before you count on raising rents.", es: "Algunas ciudades limitan los aumentos. Revisa antes de contar con subir la renta."}]]},
+ {id: "south-gate-market", img: "img/southgate.jpg", cat: "mkt", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7713353776006008078",
+  kw: "south gate news alma homes affordable townhomes long beach blvd casas asequibles precios",
+  title: {en: "South Gate News: 11 affordable townhomes approved", es: "Noticias de South Gate: aprueban 11 townhomes asequibles"},
+  sum: {en: "Alma Homes would bring 11 townhomes for sale, not for rent, to Long Beach Blvd.", es: "Alma Homes traería 11 townhomes a la venta, no en renta, a Long Beach Blvd."},
+  brk: {en: ["On November 3, 2026, South Gate's Planning Commission approved Alma Homes at 7916 Long Beach Blvd: 7 homes with 3 bedrooms and 4 with 4 bedrooms, each with 2 covered parking spaces and a private patio or balcony.", "Buyers can't earn more than 80% of LA County's median income, and the homes have to stay affordable for at least 55 years. When I posted this video it wasn't under construction and the final map review was still pending."],
+        es: ["El 3 de noviembre de 2026, la Comisión de Planeación de South Gate aprobó Alma Homes en 7916 Long Beach Blvd: 7 casas de 3 recámaras y 4 de 4 recámaras, cada una con 2 estacionamientos techados y patio o balcón privado.", "Los compradores no pueden ganar más del 80% del ingreso medio del condado de LA, y las casas deben seguir siendo asequibles por al menos 55 años. Cuando publiqué este video no estaba en construcción y faltaba la revisión final del mapa."]},
   chart: {t: {en: "Median sale price, 3 months ending Nov 2026", es: "Precio medio de venta, 3 meses hasta nov. 2026"}, max: 900000,
    rows: [[{en: "Downey", es: "Downey"}, 874366, 1], [{en: "South Gate", es: "South Gate"}, 724474]]},
   src: {en: "Source: Redfin, 3 months ending Nov 2026.", es: "Fuente: Redfin, 3 meses hasta nov. 2026."},
   warn: [[{en: "Reading one month as a trend", es: "Ver un mes como tendencia"}, {en: "Small cities have few sales, so numbers jump around. Look at several months.", es: "En ciudades pequeñas hay pocas ventas y los números brincan. Mira varios meses."}]]},
- {id: "que-es-escrow", img: "img/escrow.jpg", cat: "buy", plat: "TikTok", url: "",
-  kw: "escrow que es escrow deposit deposito cierre closing",
-  title: {en: "What is escrow?", es: "¿Qué es escrow?"},
-  sum: {en: "The neutral middle step that holds the money and paperwork until your home purchase closes.", es: "El paso neutral que guarda el dinero y los papeles hasta que se cierra la compra de tu casa."},
-  brk: {en: ["Escrow is a neutral company that holds the money and documents while the buyer and seller finish their steps: inspections, loan approval and signing.", "Your deposit goes into escrow soon after your offer is accepted, and when everything is done, escrow pays everyone and records the sale. In California it often takes about 30 days."],
-        es: ["Escrow es una compañía neutral que guarda el dinero y los documentos mientras el comprador y el vendedor terminan sus pasos: inspecciones, aprobación del préstamo y firmas.", "Tu depósito entra a escrow poco después de que aceptan tu oferta, y cuando todo está listo, escrow le paga a todos y registra la venta. En California muchas veces tarda unos 30 días."]},
-  warn: [[{en: "Wiring money without calling first", es: "Mandar dinero sin llamar antes"}, {en: "Scammers send fake wiring instructions. Always call escrow at a number you know before you wire.", es: "Hay estafadores que mandan instrucciones falsas. Siempre llama a escrow a un número que conozcas antes de transferir."}],
-         [{en: "Missing contingency deadlines", es: "Perder las fechas de contingencias"}, {en: "Your contract has deadlines for inspections and the loan. Missing them can put your deposit at risk.", es: "Tu contrato tiene fechas para inspecciones y el préstamo. Si se te pasan, tu depósito puede estar en riesgo."}]]},
- {id: "heloc", img: "img/heloc-cover.jpg", cat: "fin", plat: "TikTok", url: "",
-  kw: "heloc home equity line of credit equity plusvalía",
-  title: {en: "What's a HELOC?", es: "¿Qué es un HELOC?"},
-  sum: {en: "How a home equity line of credit lets you use your home's equity without refinancing your low rate.", es: "Cómo una línea de crédito sobre tu plusvalía te deja usar el valor de tu casa sin refinanciar tu tasa baja."},
-  brk: {en: ["A HELOC is a line of credit backed by your home. You borrow what you need, when you need it, up to a limit.", "Your first mortgage stays the same, so you keep your low rate. The catch: most HELOCs have a variable rate, and payments go up when the draw period (often about 10 years) ends."],
-        es: ["Un HELOC es una línea de crédito respaldada por tu casa. Pides lo que necesitas, cuando lo necesitas, hasta un límite.", "Tu primera hipoteca no cambia, así que conservas tu tasa baja. Lo malo: casi todos tienen tasa variable, y el pago sube cuando termina el periodo de uso (muchas veces unos 10 años)."]},
-  ex: {t: {en: "How much could you borrow?", es: "¿Cuánto podrías pedir?"}, d: {en: "Many lenders allow up to about 80% to 85% of your home's value, minus what you owe.", es: "Muchos prestamistas permiten hasta un 80% a 85% del valor de tu casa, menos lo que debes."},
-   rows: [[{en: "Home value", es: "Valor de la casa"}, "$700,000"], [{en: "85% of the value", es: "85% del valor"}, "$595,000"], [{en: "Mortgage balance you still owe", es: "Lo que aún debes"}, "−$400,000"], [{en: "Possible HELOC limit", es: "Límite posible del HELOC"}, "$195,000"]],
-   note: {en: "The lender sets the exact limit from your credit, income and appraisal.", es: "El prestamista fija el límite según tu crédito, ingresos y avalúo."}, sample: 1},
-  warn: [[{en: "Ignoring the variable rate", es: "Ignorar la tasa variable"}, {en: "If rates rise, your payment rises too. Ask how high it can go.", es: "Si suben las tasas, sube tu pago. Pregunta qué tan alto puede llegar."}],
-         [{en: "Using it for everyday spending", es: "Usarlo para gastos diarios"}, {en: "Your home is the collateral. Use it for things that build value, like repairs or paying off higher-interest debt.", es: "Tu casa es la garantía. Úsalo para cosas que suman valor, como reparaciones o pagar deudas más caras."}]]},
- {id: "refinanciar", img: "img/refinanciar.jpg", cat: "fin", plat: "TikTok", url: "",
+ {id: "refinanciar", img: "img/refinanciar.jpg", cat: "fin", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7712660237710363917",
   kw: "refinance refinanciar refi rate tasa homeowner break even cash out",
   title: {en: "Thinking about refinancing?", es: "¿Quieres refinanciar tu casa?"},
   sum: {en: "When a refinance makes sense, what it costs, and how to know if it pays off.", es: "Cuándo conviene refinanciar, cuánto cuesta y cómo saber si vale la pena."},
@@ -399,15 +471,29 @@ const GUIDES = [
    note: {en: "If you plan to stay longer than about 2½ years, this refinance pays off.", es: "Si piensas quedarte más de unos 2 años y medio, este refinanciamiento vale la pena."}, sample: 1},
   warn: [[{en: "Looking only at the payment", es: "Ver solo el pago"}, {en: "Restarting a 30-year loan can lower the payment but cost more interest overall.", es: "Empezar otro préstamo a 30 años puede bajar el pago pero costar más intereses en total."}],
          [{en: "Giving up a low rate for cash", es: "Perder una tasa baja por sacar dinero"}, {en: "If you already have a low rate, a HELOC may get you cash without replacing it.", es: "Si ya tienes una tasa baja, un HELOC puede darte dinero sin cambiarla."}]]},
- {id: "home-insurance-premium", img: "img/insurance.jpg", cat: "fin", plat: "TikTok", url: "",
-  kw: "insurance premium home insurance seguro casa fire fair plan",
-  title: {en: "Why is home insurance so expensive?", es: "¿Por qué está tan caro el seguro de casa?"},
-  sum: {en: "Why California home insurance premiums are going up, and what you can do about it.", es: "Por qué sube el seguro de casa en California, y qué puedes hacer."},
-  brk: {en: ["Your premium is what you pay for home insurance, usually monthly with your mortgage or once a year. In California, premiums have risen as wildfire and rebuilding costs went up, and some insurers stopped writing new policies.", "Get insurance quotes early when you buy, not the week before closing. Compare several companies, ask about bundling with your car, and see how a higher deductible changes the price."],
-        es: ["La prima es lo que pagas por el seguro de casa, normalmente cada mes con tu hipoteca o una vez al año. En California las primas han subido porque subió el costo de incendios y reconstrucción, y algunas aseguradoras dejaron de vender pólizas nuevas.", "Pide cotizaciones temprano cuando compres, no la semana antes del cierre. Compara varias compañías, pregunta por combinarlo con el seguro del carro, y mira cómo cambia el precio con un deducible más alto."]},
-  warn: [[{en: "Waiting until the end of escrow", es: "Esperar al final del escrow"}, {en: "Your lender needs proof of insurance to close. Shop early so it doesn't delay you.", es: "Tu prestamista necesita prueba de seguro para cerrar. Busca temprano para que no te atrase."}],
-         [{en: "Leaving it out of your budget", es: "No contarlo en tu presupuesto"}, {en: "Insurance is part of your monthly payment. Add a real quote before you decide what you can afford.", es: "El seguro es parte de tu pago mensual. Suma una cotización real antes de decidir cuánto puedes pagar."}]]},
- {id: "itin-home-loan", img: "img/itin.jpg", cat: "buy", plat: "TikTok", url: "",
+ {id: "que-es-escrow", img: "img/escrow.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7710750552732241166",
+  kw: "escrow que es escrow deposit deposito cierre closing",
+  title: {en: "What is escrow?", es: "¿Qué es escrow?"},
+  sum: {en: "The neutral middle step that holds the money and paperwork until your home purchase closes.", es: "El paso neutral que guarda el dinero y los papeles hasta que se cierra la compra de tu casa."},
+  brk: {en: ["Escrow is a neutral company that holds the money and documents while the buyer and seller finish their steps: inspections, loan approval and signing.", "Your deposit goes into escrow soon after your offer is accepted, and when everything is done, escrow pays everyone and records the sale. In California it often takes about 30 days."],
+        es: ["Escrow es una compañía neutral que guarda el dinero y los documentos mientras el comprador y el vendedor terminan sus pasos: inspecciones, aprobación del préstamo y firmas.", "Tu depósito entra a escrow poco después de que aceptan tu oferta, y cuando todo está listo, escrow le paga a todos y registra la venta. En California muchas veces tarda unos 30 días."]},
+  warn: [[{en: "Wiring money without calling first", es: "Mandar dinero sin llamar antes"}, {en: "Scammers send fake wiring instructions. Always call escrow at a number you know before you wire.", es: "Hay estafadores que mandan instrucciones falsas. Siempre llama a escrow a un número que conozcas antes de transferir."}],
+         [{en: "Missing contingency deadlines", es: "Perder las fechas de contingencias"}, {en: "Your contract has deadlines for inspections and the loan. Missing them can put your deposit at risk.", es: "Tu contrato tiene fechas para inspecciones y el préstamo. Si se te pasan, tu depósito puede estar en riesgo."}]]},
+ {id: "fha-mip", img: "img/fha-mip.jpg", cat: "fin", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7710400257301007630",
+  kw: "fha mip mortgage insurance premium refinance conventional seguro hipotecario",
+  title: {en: "FHA loan? Don't forget about MIP", es: "¿Préstamo FHA? No te olvides del MIP"},
+  sum: {en: "What FHA mortgage insurance is, how long you pay it and how you might get rid of it.", es: "Qué es el seguro hipotecario de FHA, cuánto tiempo lo pagas y cómo podrías quitarlo."},
+  brk: {en: ["MIP means mortgage insurance premium. FHA loans generally require it, and it protects the lender, not you, if the payments stop. With 10% down or more you usually pay it for 11 years. With less, it's for the whole loan.", "That doesn't mean you're stuck with it. If you qualify later, refinancing into a conventional loan can get rid of the MIP."],
+        es: ["MIP es el seguro hipotecario de FHA. Casi siempre es obligatorio y protege al prestamista, no a ti, si se dejan de hacer los pagos. Con 10% de enganche o más, normalmente lo pagas 11 años. Con menos, es por todo el préstamo.", "Eso no quiere decir que lo tengas para siempre. Si calificas más adelante, refinanciar a un préstamo convencional puede quitar el MIP."]},
+  warn: [[{en: "Forgetting MIP in your budget", es: "Olvidar el MIP en tu presupuesto"}, {en: "Ask your lender for the full monthly payment with MIP included.", es: "Pide a tu prestamista el pago mensual completo con el MIP incluido."}],
+         [{en: "Refinancing without checking the cost", es: "Refinanciar sin ver el costo"}, {en: "Compare the new rate and closing costs with what you'd save.", es: "Compara la nueva tasa y los costos de cierre con lo que ahorrarías."}]]},
+ {id: "gta-6-open-house", grp: "life", img: "img/gta-6-open-house.jpg", cat: "life", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7709657490316725518",
+  kw: "gta 6 open house funny humor comedia",
+  title: {en: "When GTA 6 comes out but you're hosting an open house", es: "Cuando sale GTA 6 pero te toca open house"},
+  sum: {en: "Sometimes you just wanna play, but the open house isn't gonna host itself.", es: "A veces nomás quieres jugar, pero el open house no se hace solo."},
+  brk: {en: ["Just a funny one from my day. If you ever see me at an open house, come say hi."],
+        es: ["Uno de risa de mi día. Si me ves en un open house, pasa a saludar."]}},
+ {id: "itin-home-loan", img: "img/itin.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7709259803943603469",
   kw: "itin no seguro social security ssn buy home comprar casa sin seguro social prestamo itin",
   title: {en: "No Social Security number? You can still buy with an ITIN", es: "No seguro, no problema: compra casa con ITIN"},
   sum: {en: "A family thought they'd have to keep renting because they didn't have a Social Security number. With an ITIN loan, they're homeowners now.", es: "Una familia pensaba que tenía que seguir rentando porque no tenía seguro social. Con un préstamo ITIN, ahora son dueños de su casa."},
@@ -416,7 +502,21 @@ const GUIDES = [
   warn: [[{en: "Thinking you can't buy without a Social Security number", es: "Pensar que no puedes comprar sin seguro social"}, {en: "That's what this family thought. Talk to me before you sign another lease.", es: "Eso pensaba esta familia. Háblame antes de firmar otro contrato de renta."}],
          [{en: "Not filing taxes", es: "No declarar impuestos"}, {en: "Lenders want your tax returns filed with your ITIN. Start filing now if you haven't.", es: "Los prestamistas piden tus declaraciones con tu ITIN. Si no has declarado, empieza ya."}],
          [{en: "Paying cash to people who promise a loan", es: "Pagarle a quien te promete un préstamo"}, {en: "Work with licensed lenders and agents. Never pay upfront fees for a guaranteed approval.", es: "Trabaja con prestamistas y agentes con licencia. Nunca pagues por adelantado por una aprobación garantizada."}]]},
- {id: "comprar-o-rentar", img: "img/comprar.jpg", cat: "buy", plat: "TikTok", url: "",
+ {id: "cold-calling-challenge", grp: "life", img: "img/cold-calling-challenge.jpg", cat: "life", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7708118405798251790",
+  kw: "cold calling leads funny humor comedia llamadas",
+  title: {en: "Cold calling until one of us gets a lead", es: "Llamando hasta que uno consiga un cliente"},
+  sum: {en: "We don't stop the video until somebody gets a lead.", es: "No paramos el video hasta que alguien consiga un cliente."},
+  brk: {en: ["A look at the part of real estate people don't usually see: picking up the phone and calling, over and over."],
+        es: ["La parte de bienes raíces que casi nadie ve: agarrar el teléfono y llamar, una y otra vez."]}},
+ {id: "5-things-before-an-offer", img: "img/5-things-before-an-offer.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7707406157173853453",
+  kw: "before offer location roof foundation plumbing electrical layout oferta techo cimientos",
+  title: {en: "5 things to look at before you make an offer", es: "5 cosas que debes revisar antes de hacer una oferta"},
+  sum: {en: "Don't just fall for the looks. Check the location, roof, foundation, plumbing and electrical, and layout.", es: "No te enamores solo de cómo se ve. Revisa la ubicación, el techo, los cimientos, la plomería y electricidad, y la distribución."},
+  brk: {en: ["Start with location: the neighborhood, your commute and what's nearby. Then the roof, because it's expensive to replace. Then the foundation: look for cracks and floors that aren't level.", "Next is plumbing and electrical, since some homes aren't up to date and that can surprise you later. Last is the layout. Ask yourself if you could really live in it."],
+        es: ["Empieza por la ubicación: la zona, tu manejo al trabajo y qué hay cerca. Luego el techo, porque es caro cambiarlo. Después los cimientos: busca grietas y pisos que no estén parejos.", "Sigue la plomería y la electricidad, porque algunas casas no están al día y eso te puede dar sorpresas. Al final, la distribución. Pregúntate si de verdad podrías vivir ahí."]},
+  warn: [[{en: "Skipping the inspection", es: "Saltarte la inspección"}, {en: "Your own walk-through helps, but it doesn't replace a professional inspection.", es: "Tu recorrido ayuda, pero no reemplaza una inspección profesional."}],
+         [{en: "Buying on emotion", es: "Comprar por emoción"}, {en: "Paint and furniture are easy to change. A roof or foundation isn't.", es: "La pintura y los muebles se cambian fácil. Un techo o los cimientos no."}]]},
+ {id: "comprar-o-rentar", img: "img/comprar.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7706660946390895885",
   kw: "comprar rentar buy vs rent renting buying equity plusvalía",
   title: {en: "Buying vs renting", es: "¿Comprar o rentar?"},
   sum: {en: "Why owning can beat renting over time: equity, a steadier payment and a home that's yours.", es: "Por qué comprar puede ganarle a rentar con el tiempo: plusvalía, un pago más estable y una casa tuya."},
@@ -424,7 +524,7 @@ const GUIDES = [
         es: ["La renta casi siempre sube cada año, y ese dinero no regresa. Con una hipoteca de tasa fija, tu capital e interés no cambian, y cada pago te da plusvalía.", "Comprar tiene costos al inicio, así que conviene más si piensas quedarte algunos años. Hagamos tus números para comparar tu renta con un pago real."]},
   warn: [[{en: "Comparing rent to the mortgage alone", es: "Comparar la renta solo con la hipoteca"}, {en: "Add property taxes, insurance and repairs to the owner's side.", es: "Suma impuestos, seguro y reparaciones del lado del dueño."}],
          [{en: "Thinking you need 20% down", es: "Pensar que necesitas 20%"}, {en: "Many buyers start with 3% to 5% down.", es: "Muchos compradores empiezan con 3% a 5% de enganche."}]]},
- {id: "antes-de-precalificar", img: "img/precalificar.jpg", cat: "buy", plat: "TikTok", url: "",
+ {id: "antes-de-precalificar", grp: "preapproval", img: "img/precalificar.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7706301247229283598",
   kw: "precalificar pre qualify pre approval credit credito documentos",
   title: {en: "What to do before you pre-qualify", es: "¿Qué deberías hacer antes de precalificar?"},
   sum: {en: "Simple steps to get ready before you talk to a lender, so your pre-qualification goes smoothly.", es: "Pasos sencillos para prepararte antes de hablar con un prestamista y precalificar sin problemas."},
@@ -432,23 +532,133 @@ const GUIDES = [
         es: ["Revisa tu crédito y paga todo a tiempo. No abras tarjetas ni préstamos nuevos, ni hagas compras grandes, antes o durante el proceso.", "Junta tus documentos: unos 2 años de W-2 o declaraciones de impuestos, talones de pago recientes y 2 meses de estados de cuenta. Ten el dinero del enganche en tu cuenta, donde se pueda comprobar."]},
   warn: [[{en: "Big cash deposits with no paper trail", es: "Depósitos grandes en efectivo sin comprobante"}, {en: "Lenders ask where large deposits came from. Keep records, or ask me before you move money.", es: "El prestamista pregunta de dónde vienen los depósitos grandes. Guarda comprobantes o pregúntame antes de mover dinero."}],
          [{en: "Financing a car right before buying", es: "Sacar un carro justo antes de comprar"}, {en: "A new payment can lower how much you qualify for.", es: "Un pago nuevo puede bajar cuánto calificas."}]]},
- {id: "rent-roll", img: "img/rentroll.jpg", cat: "invest", plat: "TikTok", url: "",
-  kw: "rent roll investor units leases rental income",
-  title: {en: "What is a rent roll and how do investors use it?", es: "¿Qué es un rent roll y cómo lo usan los inversionistas?"},
-  sum: {en: "How to read a rent roll and spot missing information before buying an investment property.", es: "Cómo leer un rent roll y encontrar lo que falta antes de comprar una propiedad de inversión."},
-  brk: {en: ["A rent roll lists every unit: tenant, rent, lease dates, deposit and whether it's occupied.", "Investors use it to see the real income. Always check it against the leases and bank deposits."],
-        es: ["Un rent roll es la lista de cada unidad: inquilino, renta, fechas del contrato, depósito y si está ocupada.", "Los inversionistas lo usan para ver el ingreso real. Siempre compáralo con los contratos y los depósitos."]},
-  ex: {t: {en: "A 4-unit rent roll", es: "Rent roll de 4 unidades"}, d: {en: "Monthly rent by unit.", es: "Renta mensual por unidad."},
-   rows: [[{en: "Unit A, lease to Aug 2027", es: "Unidad A, contrato hasta ago. 2027"}, "$2,100"], [{en: "Unit B, month to month", es: "Unidad B, mes a mes"}, "$1,650"], [{en: "Unit C, lease to Mar 2027", es: "Unidad C, contrato hasta mar. 2027"}, "$2,050"], [{en: "Unit D, vacant", es: "Unidad D, vacía"}, "$0"], [{en: "Total monthly rent", es: "Renta mensual total"}, "$5,800"]],
-   note: {en: "Unit B pays well under the others and Unit D is empty: questions to ask before you offer.", es: "La B paga mucho menos y la D está vacía: preguntas antes de ofertar."}, sample: 1},
-  warn: [[{en: "Trusting the rent roll alone", es: "Confiar solo en el rent roll"}, {en: "Ask for leases and proof of deposits.", es: "Pide los contratos y pruebas de depósitos."}],
-         [{en: "Missing local rent rules", es: "No conocer las reglas de renta"}, {en: "Some cities limit rent increases. Check before you count on raising rents.", es: "Algunas ciudades limitan los aumentos. Revisa antes de contar con subir la renta."}]]}
+ {id: "bell-gardens-2-units", img: "img/bell-gardens-2-units.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7705557407677828366",
+  kw: "bell gardens dos unidades two units fixer remodelar renta",
+  title: {en: "2 units with potential in Bell Gardens (Spanish video)", es: "Una propiedad, dos oportunidades en Bell Gardens"},
+  sum: {en: "Two separate units on a 5,040 sq ft lot, with room to remodel and rent.", es: "Dos unidades independientes en un terreno de 5,040 pies cuadrados, para remodelar y rentar."},
+  brk: {en: ["It's a 2 bed, 1 bath unit plus a 1 bed, 1 bath unit: 1,188 sq ft total on a 5,040 sq ft lot. It was built in 1938 and has a 2-car garage and separate gas and electric meters.", "A property that needs work can be a way to add value, but only if the numbers still work after the repairs. Message me to see if it's still available."],
+        es: ["Es una unidad de 2 recámaras y 1 baño, y otra de 1 recámara y 1 baño: 1,188 pies cuadrados en total en un terreno de 5,040. Se construyó en 1938 y tiene cochera para 2 autos y medidores de gas y luz separados.", "Una propiedad que necesita trabajo puede subir de valor, pero solo si los números salen después de las reparaciones. Escríbeme para ver si sigue disponible."]},
+  warn: [[{en: "Guessing the repair cost", es: "Adivinar el costo de reparar"}, {en: "Get a contractor's estimate before you decide what to offer.", es: "Pide un estimado de un contratista antes de decidir tu oferta."}],
+         [{en: "Counting on rent you haven't confirmed", es: "Contar con una renta que no confirmaste"}, {en: "Look up real rents nearby before you count on the income.", es: "Busca rentas reales en la zona antes de contar con ese ingreso."}]]},
+ {id: "heloc", img: "img/heloc-cover.jpg", cat: "fin", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7704838285553618190",
+  kw: "heloc home equity line of credit equity plusvalía",
+  title: {en: "What's a HELOC?", es: "¿Qué es un HELOC?"},
+  sum: {en: "How a home equity line of credit lets you use your home's equity without refinancing your low rate.", es: "Cómo una línea de crédito sobre tu plusvalía te deja usar el valor de tu casa sin refinanciar tu tasa baja."},
+  brk: {en: ["A HELOC is a line of credit backed by your home. You borrow what you need, when you need it, up to a limit.", "Your first mortgage stays the same, so you keep your low rate. The catch: most HELOCs have a variable rate, and payments go up when the draw period (often about 10 years) ends."],
+        es: ["Un HELOC es una línea de crédito respaldada por tu casa. Pides lo que necesitas, cuando lo necesitas, hasta un límite.", "Tu primera hipoteca no cambia, así que conservas tu tasa baja. Lo malo: casi todos tienen tasa variable, y el pago sube cuando termina el periodo de uso (muchas veces unos 10 años)."]},
+  ex: {t: {en: "How much could you borrow?", es: "¿Cuánto podrías pedir?"}, d: {en: "Many lenders allow up to about 80% to 85% of your home's value, minus what you owe.", es: "Muchos prestamistas permiten hasta un 80% a 85% del valor de tu casa, menos lo que debes."},
+   rows: [[{en: "Home value", es: "Valor de la casa"}, "$700,000"], [{en: "85% of the value", es: "85% del valor"}, "$595,000"], [{en: "Mortgage balance you still owe", es: "Lo que aún debes"}, "−$400,000"], [{en: "Possible HELOC limit", es: "Límite posible del HELOC"}, "$195,000"]],
+   note: {en: "The lender sets the exact limit from your credit, income and appraisal.", es: "El prestamista fija el límite según tu crédito, ingresos y avalúo."}, sample: 1},
+  warn: [[{en: "Ignoring the variable rate", es: "Ignorar la tasa variable"}, {en: "If rates rise, your payment rises too. Ask how high it can go.", es: "Si suben las tasas, sube tu pago. Pregunta qué tan alto puede llegar."}],
+         [{en: "Using it for everyday spending", es: "Usarlo para gastos diarios"}, {en: "Your home is the collateral. Use it for things that build value, like repairs or paying off higher-interest debt.", es: "Tu casa es la garantía. Úsalo para cosas que suman valor, como reparaciones o pagar deudas más caras."}]]},
+ {id: "45th-st-2-homes-tour", grp: "45th", img: "img/45th-st-2-homes-tour.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7704481362824236301",
+  kw: "45th st 1040 w 45th two units adu basement alley los angeles 2 casas",
+  title: {en: "Full tour: 2 homes on 1 lot on 45th St", es: "Recorrido completo: 2 casas en 1 terreno en la 45th St"},
+  sum: {en: "A remodeled main house and a brand-new ADU: 6 beds and 4 baths total.", es: "Una casa principal remodelada y un ADU nuevo: 6 recámaras y 4 baños en total."},
+  brk: {en: ["The two homes have 2,438 sq ft combined on a 6,650 sq ft lot, with 5 parking spaces and alley access. The main house has 3 bedrooms, central AC and a basement.", "The ADU in the back is new construction with 3 bedrooms, and its primary bedroom has its own bathroom and walk-in closet. Message me to see if it's still available."],
+        es: ["Las dos casas suman 2,438 pies cuadrados en un terreno de 6,650, con 5 estacionamientos y acceso al callejón. La casa principal tiene 3 recámaras, aire central y sótano.", "El ADU de atrás es construcción nueva con 3 recámaras, y la principal tiene su propio baño y walk-in closet. Escríbeme para ver si sigue disponible."]},
+  warn: [[{en: "Not checking permits", es: "No revisar permisos"}, {en: "Ask for the permits and final sign-off on every unit before you buy.", es: "Pide los permisos y la aprobación final de cada unidad antes de comprar."}],
+         [{en: "Counting on rent you haven't confirmed", es: "Contar con una renta que no confirmaste"}, {en: "Look up real rents nearby before you count on the income.", es: "Busca rentas reales en la zona antes de contar con ese ingreso."}]]},
+ {id: "3-types-of-home-ownership", img: "img/3-types-of-home-ownership.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7702958821592845581",
+  kw: "ownership title sole joint tenancy tenants in common survivorship titulo dueño",
+  title: {en: "3 common ways to own a home", es: "3 formas comunes de ser dueño de una casa"},
+  sum: {en: "Sole ownership, joint tenancy and tenancy in common, explained simply.", es: "Dueño único, joint tenancy y tenancy in common, explicados fácil."},
+  brk: {en: ["Sole ownership means you're the only owner on title. Joint tenancy means two or more people own equal shares, and if one passes away, their share goes to the other owners. That's called the right of survivorship.", "Tenancy in common lets people own different shares, like 60% and 40%. There's no right of survivorship, so a person's share goes to their heirs, not automatically to the other owners."],
+        es: ["Dueño único quiere decir que solo tú estás en el título. En joint tenancy, dos o más personas tienen partes iguales, y si una fallece, su parte pasa a los demás dueños. Eso se llama derecho de supervivencia.", "En tenancy in common cada quien puede tener una parte diferente, como 60% y 40%. No hay derecho de supervivencia, así que la parte de una persona pasa a sus herederos, no automáticamente a los otros dueños."]},
+  warn: [[{en: "Picking one without advice", es: "Escoger sin asesoría"}, {en: "How you hold title affects taxes and inheritance. Ask an attorney or tax professional. Married couples in California have other options too.", es: "La forma del título afecta impuestos y herencia. Pregúntale a un abogado o a un profesional de impuestos. Las parejas casadas en California también tienen otras opciones."}]]},
+ {id: "investor-thinking-adus", grp: "adu", img: "img/investor-thinking-adus.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7702636177546874125",
+  kw: "investor thinking episode 2 adu garage rental income garaje renta",
+  title: {en: "Investor Thinking Ep. 2: ADUs", es: "Investor Thinking Ep. 2: los ADU"},
+  sum: {en: "How a garage or empty space on your lot could become a second rent.", es: "Cómo un garaje o un espacio vacío en tu terreno puede ser una segunda renta."},
+  brk: {en: ["An ADU is an extra living unit on the same property. Investors look for homes with room to add one, because it can bring in more rent and raise the property's value.", "Before you build, think about the cost, the permits and the utilities. Sometimes the value isn't just what the property has, but what it could become."],
+        es: ["Un ADU es una vivienda extra en la misma propiedad. Los inversionistas buscan casas con espacio para agregar uno, porque puede dar más renta y subir el valor.", "Antes de construir, piensa en el costo, los permisos y los servicios. A veces el valor no es solo lo que la propiedad ya tiene, sino lo que puede llegar a ser."]},
+  chart: {t: {en: "Monthly rent, my example from the video", es: "Renta mensual, mi ejemplo del video"}, max: 4800,
+   rows: [[{en: "House only", es: "Solo la casa"}, 3000, 1], [{en: "House + ADU", es: "Casa + ADU"}, 4800]]},
+  warn: [[{en: "Forgetting the build cost", es: "Olvidar el costo de construir"}, {en: "Extra rent looks great until you count what the ADU costs to build. Run both numbers.", es: "La renta extra se ve muy bien hasta que cuentas lo que cuesta construir. Haz los dos números."}],
+         [{en: "Building without permits", es: "Construir sin permisos"}, {en: "Talk to the city first. Unpermitted units can cost you later.", es: "Habla primero con la ciudad. Una unidad sin permisos te puede salir cara."}]]},
+ {id: "carmona-ave-2-homes", grp: "carmona", img: "img/carmona-ave-2-homes.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7702206875973979406",
+  kw: "carmona ave 2541 two homes one lot adu los angeles 2 casas",
+  title: {en: "Two homes, one lot on Carmona Ave", es: "Dos casas, un terreno en Carmona Ave"},
+  sum: {en: "Each home has 3 beds and 2 baths, with a rear ADU that comes with a 10-year warranty.", es: "Cada casa tiene 3 recámaras y 2 baños, con un ADU atrás que trae garantía de 10 años."},
+  brk: {en: ["The two homes at 2541 Carmona Ave have 2,166 sq ft combined on a 5,417 sq ft lot, with a brand-new roof and new plumbing. It was offered at $1,289,000 when I posted this video.", "You could live in one and rent the other. Message me to see if it's still available."],
+        es: ["Las dos casas en 2541 Carmona Ave suman 2,166 pies cuadrados en un terreno de 5,417, con techo nuevo y plomería nueva. Estaba en $1,289,000 cuando publiqué este video.", "Podrías vivir en una y rentar la otra. Escríbeme para ver si sigue disponible."]},
+  warn: [[{en: "Not reading the warranty", es: "No leer la garantía"}, {en: "Ask for it in writing: what it covers, for how long and who stands behind it.", es: "Pídela por escrito: qué cubre, por cuánto tiempo y quién responde."}],
+         [{en: "Counting on rent you haven't confirmed", es: "Contar con una renta que no confirmaste"}, {en: "Look up real rents nearby before you count on the income.", es: "Busca rentas reales en la zona antes de contar con ese ingreso."}]]},
+ {id: "adjustable-rate-mortgage", img: "img/adjustable-rate-mortgage.jpg", cat: "fin", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7701852679248629006",
+  kw: "arm adjustable rate mortgage tasa ajustable hipoteca",
+  title: {en: "Adjustable-rate mortgages: know this before you sign", es: "Tasa ajustable (ARM): lo que debes saber antes de firmar"},
+  sum: {en: "An ARM can start with a lower rate, but your payment can go up later.", es: "Un ARM puede empezar con una tasa más baja, pero tu pago puede subir después."},
+  brk: {en: ["An adjustable-rate mortgage usually starts with a lower rate for a set time. After that the rate can adjust, and your monthly payment can go up with it.", "Before you choose one, ask your lender how high your rate and payment could go. Then ask yourself if you could comfortably pay that amount."],
+        es: ["Una hipoteca de tasa ajustable normalmente empieza con una tasa más baja por un tiempo. Después la tasa puede cambiar, y tu pago mensual puede subir.", "Antes de escogerla, pregúntale a tu prestamista qué tan alto pueden llegar la tasa y el pago. Luego pregúntate si podrías pagar esa cantidad con tranquilidad."]},
+  chart: {t: {en: "Monthly payment, my example from the video", es: "Pago mensual, mi ejemplo del video"}, max: 2400,
+   rows: [[{en: "Before the rate adjusts", es: "Antes de que cambie la tasa"}, 2000], [{en: "After the rate adjusts", es: "Después de que cambia"}, 2400, 1]]},
+  warn: [[{en: "Counting on a refinance", es: "Contar con refinanciar"}, {en: "Never assume you'll be able to refinance before the rate changes. Have a plan.", es: "Nunca des por hecho que vas a poder refinanciar antes de que cambie la tasa. Ten un plan."}],
+         [{en: "Only looking at today's payment", es: "Ver solo el pago de hoy"}, {en: "Budget for the highest payment the loan allows, not just the first one.", es: "Haz tu presupuesto con el pago más alto que permite el préstamo, no solo con el primero."}]]},
+ {id: "investor-thinking-grm", grp: "grm", img: "img/investor-thinking-grm.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7701497049933565197",
+  kw: "investor thinking episode 1 grm gross rent multiplier renta",
+  title: {en: "Investor Thinking Ep. 1: GRM", es: "Investor Thinking Ep. 1: el GRM"},
+  sum: {en: "A quick way to compare a property's price with the rent it brings in.", es: "Una forma rápida de comparar el precio de una propiedad con la renta que genera."},
+  brk: {en: ["GRM stands for gross rent multiplier. Divide the price by the yearly rent. A $600,000 property that brings in $60,000 a year has a GRM of 10. At $750,000, the same rent gives you 12.5.", "Compare it with similar properties in the same area. A lower number means more rent for the price, but use it as your first filter, not your final decision."],
+        es: ["GRM quiere decir multiplicador de renta bruta. Divide el precio entre la renta anual. Una propiedad de $600,000 que genera $60,000 al año tiene un GRM de 10. A $750,000, la misma renta te da 12.5.", "Compáralo con propiedades parecidas en la misma zona. Un número más bajo quiere decir más renta por el precio, pero úsalo como primer filtro, no como decisión final."]},
+  chart: {t: {en: "GRM with $60,000 a year in rent (lower is better)", es: "GRM con $60,000 de renta al año (más bajo es mejor)"}, max: 12.5, fmt: "x",
+   rows: [[{en: "$600,000 price", es: "Precio de $600,000"}, 10], [{en: "$750,000 price", es: "Precio de $750,000"}, 12.5, 1]]},
+  warn: [[{en: "Treating GRM as profit", es: "Confundir el GRM con ganancia"}, {en: "It doesn't count expenses, vacancies, repairs or your mortgage payment.", es: "No cuenta gastos, meses vacíos, reparaciones ni el pago de tu hipoteca."}]]},
+ {id: "6th-ave-craftsman", grp: "6thave", img: "img/6th-ave-craftsman.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7700717763551087886",
+  kw: "6th ave 5145 craftsman 90043 los angeles 4 bed remodeled casa",
+  title: {en: "Tour a remodeled California Craftsman on 6th Ave", es: "Recorrido: un Craftsman remodelado en 6th Ave"},
+  sum: {en: "4 beds, 3 baths and 2,537 sq ft, with an open kitchen and a 16-foot island.", es: "4 recámaras, 3 baños y 2,537 pies cuadrados, con cocina abierta y una isla de 16 pies."},
+  brk: {en: ["This home at 5145 6th Ave in Los Angeles is on a 6,075 sq ft lot. It has a brand-new roof, two living rooms, a big backyard and a detached garage. It was listed at $1,198,000 when I posted this video.", "The garage could work as storage, or it might be converted into an ADU if the city approves it. Message me to see if it's still available."],
+        es: ["Esta casa en 5145 6th Ave, en Los Ángeles, está en un terreno de 6,075 pies cuadrados. Tiene techo nuevo, dos salas, patio grande y garaje separado. Estaba en $1,198,000 cuando publiqué este video.", "El garaje puede servir para guardar cosas, o tal vez convertirse en ADU si la ciudad lo aprueba. Escríbeme para ver si sigue disponible."]},
+  warn: [[{en: "Assuming the garage can be an ADU", es: "Dar por hecho que el garaje puede ser ADU"}, {en: "Check with the city before you count on it.", es: "Pregunta a la ciudad antes de contar con eso."}],
+         [{en: "Not asking for the remodel permits", es: "No pedir los permisos de la remodelación"}, {en: "Ask what work was done and which permits were pulled.", es: "Pregunta qué trabajo se hizo y qué permisos se sacaron."}]]},
+ {id: "closing-costs", img: "img/closing-costs.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7700380317017804046",
+  kw: "closing costs seller credits costos de cierre creditos vendedor",
+  title: {en: "Don't forget about closing costs", es: "No te olvides de los costos de cierre"},
+  sum: {en: "What closing costs are, how much to plan for and how seller credits can help.", es: "Qué son los costos de cierre, cuánto apartar y cómo pueden ayudar los créditos del vendedor."},
+  brk: {en: ["Closing costs are the fees you pay to finish buying your home: lender, appraisal, escrow and title fees, plus prepaid property taxes and homeowner's insurance.", "They're usually around 2% to 5% of the purchase price. Depending on the deal and your loan, we may be able to negotiate seller credits to cover part of it."],
+        es: ["Los costos de cierre son lo que pagas para terminar la compra: cargos del prestamista, avalúo, escrow y título, más impuestos y seguro de casa por adelantado.", "Normalmente son de 2% a 5% del precio. Según el trato y tu préstamo, tal vez podamos negociar créditos del vendedor para cubrir una parte."]},
+  chart: {t: {en: "Closing costs on a $600,000 home", es: "Costos de cierre en una casa de $600,000"}, max: 30000,
+   rows: [[{en: "At 2%", es: "Con 2%"}, 12000], [{en: "At 5%", es: "Con 5%"}, 30000, 1]]},
+  warn: [[{en: "Only saving for the down payment", es: "Ahorrar solo para el enganche"}, {en: "Plan for both, so you're not short right before closing.", es: "Planea los dos para que no te falte justo antes de cerrar."}],
+         [{en: "Counting on seller credits", es: "Contar con los créditos del vendedor"}, {en: "They're negotiated and your loan sets limits. They're never guaranteed.", es: "Se negocian y tu préstamo pone límites. Nunca están garantizados."}]]},
+ {id: "what-is-piti", img: "img/what-is-piti.jpg", cat: "fin", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7700003846113873165",
+  kw: "piti principal interest taxes insurance pago mensual impuestos seguro",
+  title: {en: "What is PITI?", es: "¿Qué es PITI?"},
+  sum: {en: "The four parts of your monthly payment: principal, interest, taxes and insurance.", es: "Las cuatro partes de tu pago mensual: principal, interés, impuestos y seguro."},
+  brk: {en: ["Principal is the money you're paying back on the loan. Interest is what the lender charges you to borrow it. Taxes are your property taxes. Insurance protects your home against covered losses.", "That's why you can't budget with just the price and the rate. Some homes also have HOA fees or other costs on top."],
+        es: ["El principal es el dinero que le vas pagando al préstamo. El interés es lo que te cobra el prestamista. Los impuestos son los de la propiedad. El seguro protege tu casa contra daños cubiertos.", "Por eso no basta con ver el precio y la tasa. Algunas casas también tienen cuota de HOA u otros gastos."]},
+  warn: [[{en: "Budgeting with only the loan payment", es: "Hacer el presupuesto solo con el préstamo"}, {en: "Ask for the full monthly number, with taxes, insurance and any HOA.", es: "Pide el número completo al mes, con impuestos, seguro y HOA si hay."}]]},
+ {id: "waiting-for-rates-to-drop", img: "img/waiting-for-rates-to-drop.jpg", cat: "mkt", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7697434759156239629",
+  kw: "interest rates waiting market competition refinance tasas esperar",
+  title: {en: "Waiting for rates to drop? Watch this first", es: "¿Esperas a que bajen las tasas? Mira esto primero"},
+  sum: {en: "Why higher rates can mean less competition and more room to negotiate.", es: "Por qué las tasas altas pueden dar menos competencia y más espacio para negociar."},
+  brk: {en: ["When rates are higher, some buyers step back. That can mean less competition and more negotiating power for you. When rates come down, more buyers may come back for the same homes.", "People say \"marry the home, date the rate.\" The idea is to find the right home at a payment you can handle today. If rates drop later, you may be able to refinance."],
+        es: ["Cuando las tasas están altas, algunos compradores se esperan. Eso puede darte menos competencia y más poder para negociar. Cuando bajan, pueden regresar más compradores por las mismas casas.", "Dicen \"cásate con la casa, sal con la tasa\". La idea es encontrar la casa correcta con un pago que puedas hacer hoy. Si las tasas bajan después, tal vez puedas refinanciar."]},
+  warn: [[{en: "Buying a payment you can't handle", es: "Comprar con un pago que no puedes"}, {en: "Nobody can promise rates will drop or that you'll qualify to refinance. Today's payment has to work.", es: "Nadie te puede prometer que las tasas bajen o que califiques para refinanciar. El pago de hoy tiene que funcionar."}]]},
+ {id: "3-things-before-pre-approval", grp: "preapproval", img: "img/3-things-before-pre-approval.jpg", cat: "buy", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7697027691987406093",
+  kw: "pre-approval preapproval income credit down payment precalificar",
+  title: {en: "3 things lenders look at before you get pre-approved", es: "3 cosas que revisan antes de pre-aprobarte"},
+  sum: {en: "Income, credit and money for the down payment, and what to do if you're not there yet.", es: "Ingresos, crédito y dinero para el enganche, y qué hacer si todavía no estás listo."},
+  brk: {en: ["Lenders look at your income to see what payment you can handle. Then your credit: FHA's minimum is 580 for 3.5% down, but many lenders want a higher score, like 620.", "Last is money for the down payment. Some loans let you put down 3% or 3.5%, and there are assistance programs if you qualify. If you're not there yet, that's okay. We can make a plan."],
+        es: ["Revisan tus ingresos para ver qué pago puedes hacer. Luego tu crédito: el mínimo de FHA es 580 para dar 3.5%, pero muchos prestamistas piden más, como 620.", "Al final, el dinero para el enganche. Algunos préstamos permiten dar 3% o 3.5%, y hay programas de ayuda si calificas. Si todavía no estás listo, no pasa nada. Podemos hacer un plan."]},
+  warn: [[{en: "Shopping before you know your number", es: "Buscar casa sin saber tu número"}, {en: "Get pre-approved first, so you only look at homes that fit your payment.", es: "Pre-apruébate primero para ver solo casas que queden con tu pago."}]]},
+ {id: "cimarron-st-duplex", grp: "cimarron", img: "img/cimarron-st-duplex.jpg", cat: "invest", plat: "TikTok", url: "https://www.tiktok.com/@bryansellsla/video/7695184457321417998",
+  kw: "cimarron st 5214 duplex 90062 two homes one lot los angeles 2 casas",
+  title: {en: "Remodeled duplex on Cimarron St: two homes, one lot", es: "Dúplex remodelado en Cimarron St: dos casas, un terreno"},
+  sum: {en: "4 beds and 4 baths total, with a private garage for each unit.", es: "4 recámaras y 4 baños en total, con garaje privado para cada unidad."},
+  brk: {en: ["This duplex at 5214 Cimarron St in Los Angeles was newly remodeled and vacant, with 2 private garages and a driveway for 3 cars. It was listed at $875,000 when I posted this video.", "With two units you could live in one and rent the other, or rent both. Message me to see if it's still available."],
+        es: ["Este dúplex en 5214 Cimarron St, en Los Ángeles, estaba recién remodelado y vacío, con 2 garajes privados y entrada para 3 carros. Estaba en $875,000 cuando publiqué este video.", "Con dos unidades puedes vivir en una y rentar la otra, o rentar las dos. Escríbeme para ver si sigue disponible."]},
+  warn: [[{en: "Not checking permits", es: "No revisar permisos"}, {en: "Ask for the permits and final sign-off on every unit before you buy.", es: "Pide los permisos y la aprobación final de cada unidad antes de comprar."}],
+         [{en: "Counting on rent you haven't confirmed", es: "Contar con una renta que no confirmaste"}, {en: "Look up real rents nearby before you count on the income.", es: "Busca rentas reales en la zona antes de contar con ese ingreso."}]]}
 ];
 /* Old links keep working */
-const ALIAS = {"down-payment-20": "cant-afford-down-payment", "south-gate-dec-2026": "south-gate-market", "downey-dec-2026": "south-gate-market", "adu": "adu-grm", "termite": "termite-inspection"};
+const ALIAS = {"down-payment-20": "cant-afford-down-payment", "south-gate-dec-2026": "south-gate-market", "downey-dec-2026": "south-gate-market", "adu": "adu-grm", "termite": "termite-inspection", "home-insurance-premium": "fha-mip"};
 
 const T = {
- en: {home: "Home", lib: "Video Library", contact: "Contact", talk: "Let's talk", chip: "Real estate tips you'll actually use",
+ en: {rates: "Rates", rH: "Want to know the rates? Get my free newsletter.", rLede: "Subscribe here and I'll email you where conventional, FHA and VA rates are at, every week or once a month.", rEmail: "Email", rOften: "How often?", rLang: "Which language do you want it in?", rEn: "in English", rEs: "in Spanish", rWeek: "Every week", rMonth: "Once a month", rGo: "Subscribe", rTop: "Get my free rates newsletter",
+  rFine: "Bryan may also call or text you about real estate. You can stop the newsletter any time.", rNeed: "Add your name, a 10 digit phone number and your email.", rWait: "Saving…", rDone: "You're on the list. The next newsletter is coming to you.", rLast: "Last step: send this to Bryan and he'll add you.", rSubj: "Add me to the rates newsletter",
+  rAsk: (n, o, l) => `Hi Bryan, this is ${n}. Add me to the rates newsletter, ${o === "monthly" ? "once a month" : "every week"}, ${l}.`,
+  home: "Home", lib: "Video Library", contact: "Contact", talk: "Let's talk", chip: "Real estate tips you'll actually use",
   h1: "Real estate, without the confusing stuff.", lede: "I turn my Instagram, TikTok and Facebook videos into simple guides with real numbers, useful examples and zero stuffy jargon.",
   ph: "Try HELOC, ADU, down payment…", find: "Find my guide", goals: "Let's talk about your goals", meta: "The Ave Agency · DRE #02449315 · English & Español",
   sticker: "Let's make it make sense!", hey: "Hey, I'm Bryan!", heySub: "Your real estate guide",
@@ -465,7 +675,10 @@ const T = {
   need: "Add your name and a phone or email so Bryan can reply.", copied: "Copied. Paste it in a text or email to Bryan.", fail: "Couldn't copy. Select the message and copy it.",
   mHi: n => `Hi Bryan, this is ${n}.`, mAbout: "About:", mVideo: "Your video:", mPhone: "Phone:", mEmail: "Email:", subj: "Question from your website",
   fAbout: "Helping buyers, homeowners and investors make confident real estate decisions through clear education. Hablo español.", topics: "Topics", follow: "Follow and connect", disc: "Educational content only, not legal or tax advice.", soon: "Links coming soon"},
- es: {home: "Inicio", lib: "Videos", contact: "Contacto", talk: "Hablemos", chip: "Consejos de bienes raíces que sí vas a usar",
+ es: {rates: "Tasas", rH: "¿Quieres saber las tasas? Recibe mi newsletter gratis.", rLede: "Suscríbete aquí y te mando un correo con cómo andan las tasas convencional, FHA y VA, cada semana o una vez al mes.", rEmail: "Correo", rOften: "¿Cada cuánto?", rLang: "¿En qué idioma lo quieres?", rEn: "en inglés", rEs: "en español", rWeek: "Cada semana", rMonth: "Una vez al mes", rGo: "Suscribirme", rTop: "Recibe mi newsletter gratis de tasas",
+  rFine: "Bryan también te puede llamar o textear sobre bienes raíces. Puedes parar el newsletter cuando quieras.", rNeed: "Pon tu nombre, un teléfono de 10 números y tu correo.", rWait: "Guardando…", rDone: "Ya estás en la lista. Te va a llegar el próximo newsletter.", rLast: "Último paso: mándaselo a Bryan y él te agrega.", rSubj: "Agrégame al newsletter de tasas",
+  rAsk: (n, o, l) => `Hola Bryan, soy ${n}. Agrégame al newsletter de tasas, ${o === "monthly" ? "una vez al mes" : "cada semana"}, ${l}.`,
+  home: "Inicio", lib: "Videos", contact: "Contacto", talk: "Hablemos", chip: "Consejos de bienes raíces que sí vas a usar",
   h1: "Bienes raíces, sin lo complicado.", lede: "Convierto mis videos de Instagram, TikTok y Facebook en guías sencillas con números reales, ejemplos útiles y cero palabras rebuscadas.",
   ph: "Prueba HELOC, ADU, enganche…", find: "Buscar mi guía", goals: "Hablemos de tus metas", meta: "The Ave Agency · DRE #02449315 · English & Español",
   sticker: "¡Vamos a entenderlo!", hey: "¡Hola, soy Bryan!", heySub: "Tu guía de bienes raíces",
@@ -509,6 +722,17 @@ function matches(g) {
  return [g.title.en, g.title.es, g.sum.en, g.sum.es, g.kw, CATS[g.cat].en, CATS[g.cat].es].join(" ").toLowerCase().includes(q);
 }
 
+/* Home page: the newest video first, then a mix. It takes turns between topics and never repeats a grp. */
+function homePicks(n = 8) {
+ const out = [], used = new Set(), cats = Object.keys(CATS);
+ const add = g => { out.push(g); if (g.grp) used.add(g.grp); };
+ add(GUIDES[0]);
+ for (let i = cats.indexOf(GUIDES[0].cat) + 1, miss = 0; out.length < n && miss < cats.length; i++) {
+  const g = GUIDES.find(x => x.cat === cats[i % cats.length] && !out.includes(x) && !used.has(x.grp));
+  if (g) { add(g); miss = 0; } else miss++;
+ }
+ return out;
+}
 function viewHome() {
  return `<header class="band hero">
   <div class="blob" style="width:340px;height:340px;background:var(--mint);border:2px solid var(--line);right:-120px;top:-150px"></div>
@@ -528,13 +752,13 @@ function viewHome() {
  <section class="band">
   <div class="wrap">
    <div class="head"><div><p class="eyebrow">${t("feedEy")}</p><h2>${t("feedH")}</h2></div><a class="btn white sm" href="#library">${t("all")} →</a></div>
-   <div class="grid">${GUIDES.slice(0, 8).map(card).join("")}</div>
+   <div class="grid">${homePicks().map(card).join("")}</div>
   </div>
  </section>
  <section class="band goals">
   <div class="wrap">
    <p class="eyebrow" style="color:var(--ink)">${t("goalEy")}</p><h2 style="margin-bottom:28px">${t("goalH")}</h2>
-   <div class="gcards">${Object.entries(CATS).filter(([k]) => GUIDES.some(g => g.cat === k)).map(([k, c]) => { const n = GUIDES.filter(g => g.cat === k).length; return `<button type="button" class="gcard ${c.cls}" data-cat="${k}"><span class="gtop"><span class="ico">${ICONS[c.ico]}</span><span class="count">${n} ${n === 1 ? t("guide1") : t("guideN")}</span></span><h3>${esc(c[lang])}</h3><span>${esc(L(c.d))}</span><span class="pills">${L(c.pills).map(p => `<span>${esc(p)}</span>`).join("")}</span><span class="explore">${t("explore")} ${esc(c[lang])} →</span></button>`; }).join("")}</div>
+   <div class="gcards">${Object.entries(CATS).filter(([k]) => k !== "life" && GUIDES.some(g => g.cat === k)).map(([k, c]) => { const n = GUIDES.filter(g => g.cat === k).length; return `<button type="button" class="gcard ${c.cls}" data-cat="${k}"><span class="gtop"><span class="ico">${ICONS[c.ico]}</span><span class="count">${n} ${n === 1 ? t("guide1") : t("guideN")}</span></span><h3>${esc(c[lang])}</h3><span>${esc(L(c.d))}</span><span class="pills">${L(c.pills).map(p => `<span>${esc(p)}</span>`).join("")}</span><span class="explore">${t("explore")} ${esc(c[lang])} →</span></button>`; }).join("")}</div>
   </div>
  </section>`;
 }
@@ -563,7 +787,7 @@ function viewGuide(g) {
    <div class="body">
     <div class="sec"><p class="eyebrow">${t("bEy")}</p><h2>${t("bH")}</h2>${L(g.brk).map(p => `<p>${esc(p)}</p>`).join("")}${chart}${g.src ? `<p class="sample">${esc(L(g.src))}</p>` : ""}${g.more ? `<p style="margin-top:14px"><a class="btn white sm" href="${esc(g.more)}">${t("moreInfo")} ↗</a></p>` : ""}</div>
     ${ex}
-    <div class="sec"><h2>${t("wH")}</h2>${g.warn.map(w => `<div class="warn"><b>⚠ ${esc(L(w[0]))}</b><p>${esc(L(w[1]))}</p></div>`).join("")}</div>
+    ${g.warn ? `<div class="sec"><h2>${t("wH")}</h2>${g.warn.map(w => `<div class="warn"><b>⚠ ${esc(L(w[0]))}</b><p>${esc(L(w[1]))}</p></div>`).join("")}</div>` : ""}
    </div>
   </div>
  </section>`;
@@ -588,15 +812,19 @@ function renderStatic() {
  $("nLib").toggleAttribute("aria-current", route === "library"); if (route === "library") $("nLib").setAttribute("aria-current", "page");
  if ($("out").classList.contains("on")) show();
 }
+const RATES = $("rates");   /* newsletter signup: right under the top section on the home page, near the bottom on the other pages */
 function render() {
  cur = route === "guide" ? byId(gid) : null;
  $("view").innerHTML = route === "library" ? viewLib() : cur ? viewGuide(cur) : viewHome();
  $("after").innerHTML = cur ? viewNext(cur) : "";
+ const top = $("view").querySelector(".hero");
+ (top || $("after")).after(RATES);
  renderStatic();
  if (cur) $("help").value = "topic";
 }
 function go() {
  const h = decodeURIComponent(location.hash.slice(1));
+ if (h === "rates") { if (!$("view").innerHTML) { route = "home"; render(); } $("rates").scrollIntoView(); return; }
  if (h === "contact") { if (!$("view").innerHTML) { route = "home"; render(); } $("contact").scrollIntoView(); return; }
  route = h === "library" ? "library" : byId(h) ? "guide" : "home";
  if (route === "guide") gid = ALIAS[h] || h;
@@ -636,8 +864,35 @@ $("form").addEventListener("submit", e => {
  if (!$("nm").value.trim() || !($("ph").value.trim() || $("em").value.trim())) { $("err").textContent = t("need"); $(!$("nm").value.trim() ? "nm" : "ph").focus(); return; }
  $("err").textContent = ""; show();
 });
+let rKey = "", rPicked = false;
+const rLang = () => $("rles").checked ? "es" : "en";
+const rMatch = () => { if (!rPicked) $(lang === "es" ? "rles" : "rlen").checked = true; };
+for (const id of ["rlen", "rles"]) $(id).addEventListener("change", () => { rPicked = true; });
+rMatch();
+const rSay = k => { rKey = k; $("rmsg").textContent = k ? t(k) : ""; };
+function rSend() {
+ const m = t("rAsk")($("rn").value.trim(), $("ro").value, t(rLang() === "es" ? "rEs" : "rEn")) + "\n" + t("mPhone") + " " + $("rp").value.trim() + "\n" + t("mEmail") + " " + $("re").value.trim();
+ $("rsms").href = "sms:+13239013707?&body=" + encodeURIComponent(m);
+ $("rmail").href = "mailto:Bryan@theave.agency?subject=" + encodeURIComponent(t("rSubj")) + "&body=" + encodeURIComponent(m);
+ $("rout").hidden = false; rSay("rLast");
+}
+$("rform").addEventListener("submit", async e => {
+ e.preventDefault();
+ const n = $("rn").value.trim(), p = $("rp").value.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, ""), m = $("re").value.trim();
+ $("rout").hidden = true;
+ const bad = !n ? "rn" : p.length !== 10 ? "rp" : !/^[a-z0-9][a-z0-9._%+-]*@[a-z0-9.-]+\.[a-z]{2,}$/i.test(m) ? "re" : "";
+ if (bad) { rSay("rNeed"); $(bad).focus(); return; }
+ if (!COLLECTOR) { rSend(); return; }
+ $("rgo").disabled = true; rSay("rWait");
+ try {
+  const r = await fetch(COLLECTOR, {method: "POST", body: JSON.stringify({name: n, phone: p, email: m, often: $("ro").value, lang: rLang(), website: $("rw").value})});
+  if ((await r.text()).trim() !== "ok") throw 0;
+  $("rform").reset(); rPicked = false; rMatch(); rSay("rDone");
+ } catch (er) { rSend(); }
+ $("rgo").disabled = false;
+});
 $("copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText(build()); $("copied").textContent = t("copied"); } catch (er) { $("copied").textContent = t("fail"); } });
-const setLang = l => { lang = l; try { localStorage.setItem("bc-lang", l); } catch (er) {} render(); if ($("err").textContent) $("err").textContent = t("need"); };
+const setLang = l => { lang = l; try { localStorage.setItem("bc-lang", l); } catch (er) {} render(); rMatch(); if (rKey === "rLast") rSend(); else rSay(rKey); if ($("err").textContent) $("err").textContent = t("need"); };
 $("en").addEventListener("click", () => setLang("en"));
 $("es").addEventListener("click", () => setLang("es"));
 addEventListener("hashchange", go);
@@ -645,5 +900,52 @@ go();
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<style>
+#intro{position:fixed;inset:0;z-index:9999;background:#2a2b2c;color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:24px;transition:transform .7s cubic-bezier(.7,0,.2,1),opacity .7s}
+#intro[hidden]{display:none}
+#intro.out{transform:translateY(-100%)}
+#intro .iw{width:min(560px,100%);text-align:center;font-family:"Bricolage Grotesque",Figtree,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1}
+#intro .l{opacity:0;transform:translateY(18px);animation:inUp .5s forwards}
+#intro .l1{font-size:clamp(28px,7vw,46px);animation-delay:.2s}#intro .l1 b{color:#8cc63f}
+#intro .l2{font-size:clamp(44px,12vw,80px);margin-top:6px;animation-delay:.6s}
+#intro .dots i{display:inline-block;width:.16em;height:.16em;border-radius:50%;background:#8cc63f;margin-left:.06em;opacity:0;animation:inPop .25s forwards}
+#intro .dots i:nth-child(1){animation-delay:1.05s}#intro .dots i:nth-child(2){animation-delay:1.25s}#intro .dots i:nth-child(3){animation-delay:1.45s}
+#intro .house{position:relative;margin:28px auto 0;width:min(440px,92%);aspect-ratio:440/220}
+#intro .house svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#intro .house path{fill:none;stroke:#8cc63f;stroke-width:6;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw .8s 1.7s ease-out forwards}
+#intro .iam{position:absolute;left:0;right:0;bottom:12%;font-size:clamp(64px,17vw,118px);opacity:0;transform:scale(.6);animation:inBig .45s 2.35s cubic-bezier(.3,1.6,.5,1) forwards}
+#intro .iam i{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:#8cc63f;margin-left:.05em}
+#intro .me{display:flex;align-items:center;gap:12px;justify-content:center;margin-top:26px;opacity:0;animation:inUp .5s 2.9s forwards;font:600 14px/1.3 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-align:left}
+#intro .me img{width:52px;height:52px;border-radius:50%;border:3px solid #8cc63f;object-fit:cover}
+#intro .me em{font-style:normal;color:#8cc63f}
+#intro .skip{position:absolute;top:max(16px,env(safe-area-inset-top));right:16px;background:none;border:2px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;font:700 14px Figtree,sans-serif;min-height:44px;padding:0 18px;cursor:pointer}
+@keyframes inUp{to{opacity:1;transform:none}}@keyframes inPop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:none}}
+@keyframes inBig{to{opacity:1;transform:none}}@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){#intro *{animation-duration:.01s!important;animation-delay:0s!important}#intro{transition:opacity .3s}#intro.out{transform:none;opacity:0}}
+</style>
+<div id="intro" hidden role="dialog" aria-label="Welcome">
+ <button class="skip" type="button">Skip</button>
+ <div class="iw">
+  <p class="l l1"><b>who's</b> the best</p>
+  <p class="l l2">realtor<span class="dots"><i></i><i></i><i></i></span></p>
+  <div class="house"><svg viewBox="0 0 440 220" aria-hidden="true"><path d="M6 214 V70 H96 V48 L262 6 L434 58 V214 Z"/></svg><p class="iam">i am<i></i></p></div>
+  <div class="me"><img src="img/avatar.jpg" alt=""><span>Bryan Castro<br><em>The Ave</em> Agency</span></div>
+ </div>
+</div>
+<script>
+(() => {
+  const qr = /[?&]qr\b/.test(location.search) || location.hash === "#qr";
+  if (!qr) return;
+  const el = document.getElementById("intro");
+  if (location.hash === "#qr") { history.replaceState(null, "", location.pathname + location.search + "#home"); dispatchEvent(new HashChangeEvent("hashchange")); }
+  el.hidden = false; document.documentElement.style.overflow = "hidden";
+  const es = (() => { try { return localStorage.getItem("bc-lang") === "es"; } catch (e) { return false; } })();
+  if (es) { el.querySelector(".skip").textContent = "Saltar"; el.querySelector(".l1").innerHTML = "<b>¿quién es</b> el mejor"; el.querySelector(".l2").firstChild.textContent = "realtor"; el.querySelector(".iam").firstChild.textContent = "yo"; }
+  let done = false;
+  const end = () => { if (done) return; done = true; el.classList.add("out"); document.documentElement.style.overflow = ""; setTimeout(() => { el.hidden = true; }, 750); };
+  el.querySelector(".skip").addEventListener("click", end);
+  setTimeout(end, matchMedia("(prefers-reduced-motion: reduce)").matches ? 1800 : 4300);
+})();
+</script>
 </body>
 </html>
